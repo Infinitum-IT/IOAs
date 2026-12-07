@@ -283,6 +283,7 @@ account-sendgrid.com
 account.kemper-support.com
 account.klaviyo-hr.com
 account.mabeemail.com
+account.options.vu
 account.resolutions.vu
 account.securian-hr.com
 accounts.occasion.vu
@@ -2285,6 +2286,7 @@ gofundme-okta.com
 gofur.store
 gogogoghacker.no-ip.org
 golajad.oalroax.com
+goldpmetal.shop
 golighting.com
 golij.redirectme.net
 goliroot.duckdns.org
@@ -4761,6 +4763,7 @@ pkwh21.hopto.org
 pkypriv8.duckdns.org
 pl10als.dns.navy
 pl15als.dns.navy
+plain-project-setup-8ruy.bolt.host
 plaminel516.gruposenhordobonfim.com
 planchereserver.com
 planewave1.ddns.net
@@ -5503,6 +5506,7 @@ shandpay.top
 shandpey.world
 shanghud.com
 sharanilodge.com
+sharemyhtml.com
 sharing-folders.com
 sharky1590.no-ip.biz
 sharpknife.click
@@ -6888,6 +6892,7 @@ www.ndocbepass.dynv6.net
 www.ndocreply.giize.com
 www.neivater.pt
 www.newtoncoin.club
+www.ni03hfph.com
 www.nid-check.o-r.kr
 www.nid-login.tsx4is.dynuddns.com
 www.nids.nblog4krs.dynu.org
