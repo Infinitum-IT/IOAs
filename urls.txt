@@ -1113,6 +1113,7 @@ http://64.188.64.41/cameron/skye/manderfeld/spc
 http://64.188.64.41/cameron/skye/manderfeld/w.sh
 http://64.188.64.41/cameron/skye/manderfeld/wget.sh
 http://64.188.64.41/cameron/skye/manderfeld/x86_64
+http://64.204.80.111/vmware.exe
 http://64.226.91.31/8usa.sh
 http://64.226.91.31/all.sh
 http://64.226.91.31/bins/xova.sh4
@@ -1526,6 +1527,7 @@ http://103.212.53.219:59801/
 http://104.193.63.208:38191/bin.sh
 http://104.193.63.208:43389/bin.sh
 http://104.193.63.208:43389/i
+http://104.223.123.137:30004/file.exe
 http://106.38.201.51:8001/jquery-3.3.1.min.js
 http://106.40.66.159:57353/bin.sh
 http://106.40.66.159:57353/i
@@ -3235,6 +3237,7 @@ http://130.12.180.176/k
 http://130.12.180.176/mips
 http://130.12.180.176/mipseb
 http://130.12.180.176/mpsl
+http://132.243.175.158:5004
 http://135.225.120.199/ssh.sh
 http://135.225.120.199/vye32gss2g38ekhmakrlddjgrnf2ybt4/fgx8snca4txepa.arc
 http://135.225.120.199/vye32gss2g38ekhmakrlddjgrnf2ybt4/fgx8snca4txepa.arm
@@ -3567,6 +3570,8 @@ http://178.141.221.107:47439/i
 http://178.161.163.123:14361/i
 http://178.215.224.252/v10/ukyh.php
 http://179.60.149.194:8080/fdgjsdmt
+http://180.71.194.241:4999/s
+http://180.71.194.241:5999/s
 http://180.106.31.82:33718/bin.sh
 http://180.106.31.82:33718/i
 http://180.115.68.35:53119/bin.sh
@@ -4667,6 +4672,9 @@ http://newbinhost.giize.com:8083/supplysrvarm
 http://newbinhost.giize.com:8083/supplysrvmpsl
 http://newbinhost.giize.com:8083/supplysrvsh4
 http://newbinhost.giize.com:8083/supplysrvx86
+http://nip.io
+http://nip.io/dl/avkiller_2d.zip
+http://nip.io/dl/v8agent.exe
 http://ns2.padyhost.com/8usa.sh
 http://ns2.padyhost.com/bins/unhanaaw.arm7
 http://ns2.padyhost.com/bins/unhanaaw.ppc
@@ -4724,6 +4732,7 @@ http://st.cloins.com/
 http://sub.areal-parfumi.si/kk/lnnuda.log
 http://sub.areal-parfumi.si/new/ofwcwpm.jpg
 http://sxcvxzxcvcxzoz.wuaze.com/arquivo_20251214095055.txt
+http://system.web/machinekey
 http://taskmgrdev.com/e/jymuty.png
 http://test-1627838.shop/endpoint
 http://testprofitapi.kkscoin.com
@@ -4987,6 +4996,11 @@ https://172.233.72.15/fwlink
 https://178.22.24.253:58888/gateway/18bv48hp.ve6up
 https://178.105.203.113/
 https://178.105.212.106/
+https://179.43.175.22
+https://179.43.175.22.nip.io/dl/
+https://179.43.175.22.nip.io/dl/avkiller_2d.zip
+https://179.43.175.22.nip.io/dl/v8agent.exe
+https://179.43.175.22/dl/credscan6.ps1
 https://185.208.156.252/u9dvjmfd/index.php
 https://188.40.215.132/
 https://188.119.112.115/dlpagent.msi
