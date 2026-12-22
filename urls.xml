@@ -1,11 +1,74 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urls>
+    <url>ftp://149.248.17.88/files/m.exe</url>
+    <url>ftp://194.36.178.241/upsupx3.txt</url>
+    <url>ftp://ftp.jiancai008.com/dllhost.exe</url>
     <url>http://1.2.185.44:48554/bin.sh</url>
     <url>http://1.2.185.44:48554/i</url>
     <url>http://1.181.227.62:56784/i</url>
     <url>http://1.181.227.74:57546/bin.sh</url>
     <url>http://1.196.90.69:36741/bin.sh</url>
     <url>http://1.196.90.69:36741/i</url>
+    <url>http://2.57.122.129:8080/m.hta</url>
+    <url>http://2.57.122.129:8080/p987142.hta</url>
+    <url>http://2.57.122.129:8080/p2869097.hta</url>
+    <url>http://2.57.122.129:8080/p3619660.hta</url>
+    <url>http://2.57.122.129:8080/p3937917.hta</url>
+    <url>http://2.57.122.129:8080/p7272522.hta</url>
+    <url>http://2.57.122.129:8080/p7933446.hta</url>
+    <url>http://2.57.122.129:8080/p10801063.hta</url>
+    <url>http://2.57.122.129:8080/p11163608.hta</url>
+    <url>http://2.57.122.129:8080/p11387374.hta</url>
+    <url>http://2.57.122.129:8080/p12549785.hta</url>
+    <url>http://2.57.122.129:8080/p14665180.hta</url>
+    <url>http://2.57.122.129:8080/p14785823.hta</url>
+    <url>http://2.57.122.129:8080/p15257928.hta</url>
+    <url>http://2.57.122.129:8080/w.exe</url>
+    <url>http://2.57.122.129:9099</url>
+    <url>http://2.57.122.129:9099/cmd?h=%computername%</url>
+    <url>http://2.57.122.129:9099/dl.ps1</url>
+    <url>http://2.57.122.129:9099/inst745.hta</url>
+    <url>http://2.57.122.129:9099/inst178490.hta</url>
+    <url>http://2.57.122.129:9099/inst787795.hta</url>
+    <url>http://2.57.122.129:9099/inst808956.hta</url>
+    <url>http://2.57.122.129:9099/inst&lt;digits&gt;.hta</url>
+    <url>http://2.57.122.129:9099/p.ps1</url>
+    <url>http://2.57.122.129:9099/p/hb/%computername%</url>
+    <url>http://2.57.122.129:9099/p/installed/25iismedia</url>
+    <url>http://2.57.122.129:9099/p/installed/1020466-app01</url>
+    <url>http://2.57.122.129:9099/p/installed/cms_mobile_app</url>
+    <url>http://2.57.122.129:9099/p/installed/colobus</url>
+    <url>http://2.57.122.129:9099/p/installed/doo-vps-001</url>
+    <url>http://2.57.122.129:9099/p/installed/dq-sage-app01</url>
+    <url>http://2.57.122.129:9099/p/installed/es-crm-02</url>
+    <url>http://2.57.122.129:9099/p/installed/fdr-webapi</url>
+    <url>http://2.57.122.129:9099/p/installed/hibsrv01</url>
+    <url>http://2.57.122.129:9099/p/installed/madehnrad1</url>
+    <url>http://2.57.122.129:9099/p/installed/mcfrdsgw1</url>
+    <url>http://2.57.122.129:9099/p/installed/memoq02</url>
+    <url>http://2.57.122.129:9099/p/installed/mo-webapps</url>
+    <url>http://2.57.122.129:9099/p/installed/mtimeappsrv</url>
+    <url>http://2.57.122.129:9099/p/installed/nexx-srv</url>
+    <url>http://2.57.122.129:9099/p/installed/nl-dev-rds11</url>
+    <url>http://2.57.122.129:9099/p/installed/pacs</url>
+    <url>http://2.57.122.129:9099/p/installed/rsgfp-fps2</url>
+    <url>http://2.57.122.129:9099/p/installed/s-oit030</url>
+    <url>http://2.57.122.129:9099/p/installed/sdi-rdgw01</url>
+    <url>http://2.57.122.129:9099/p/installed/sgapro</url>
+    <url>http://2.57.122.129:9099/p/installed/srv-app</url>
+    <url>http://2.57.122.129:9099/p/installed/srv-erp01</url>
+    <url>http://2.57.122.129:9099/p/installed/srv-produccion</url>
+    <url>http://2.57.122.129:9099/p/installed/srvadmrdw01</url>
+    <url>http://2.57.122.129:9099/p/installed/srvtaclimaind01</url>
+    <url>http://2.57.122.129:9099/p/installed/svxphonedmz</url>
+    <url>http://2.57.122.129:9099/p/installed/swb</url>
+    <url>http://2.57.122.129:9099/p/installed/tmtwebserver</url>
+    <url>http://2.57.122.129:9099/p/installed/voxco-fmo-005</url>
+    <url>http://2.57.122.129:9099/p/installed/voxco-fmo-006</url>
+    <url>http://2.57.122.129:9099/p/installed/w2k12rdsucrf00</url>
+    <url>http://2.57.122.129:9099/p/installed/wgn-dcw01</url>
+    <url>http://2.57.122.129:9099/p/noexe</url>
+    <url>http://2.59.219.38:8151/404_1.txt</url>
     <url>http://2.160.233.162:38918/.i</url>
     <url>http://2.187.6.236:51400/.i</url>
     <url>http://2.187.35.217:37409/mozi.m</url>
@@ -32,7 +95,11 @@
     <url>http://7controller.ru/videos.html</url>
     <url>http://8.134.80.227:443/chromeupdate/shellex/index.php</url>
     <url>http://8.141.113.248:5995/02.08.2022.exe</url>
+    <url>http://8.221.108.61/vmtoolsd.exe</url>
     <url>http://8controller.ru/videos.html</url>
+    <url>http://9.247.136.111/t4.exe</url>
+    <url>http://9.247.136.111/t6.exe</url>
+    <url>http://9.247.136.111/t9.exe</url>
     <url>http://9controller.ru/videos.html</url>
     <url>http://10controller.online/videos.html</url>
     <url>http://10controller.ru/videos.html</url>
@@ -52,9 +119,11 @@
     <url>http://20.81.164.199:8888/update</url>
     <url>http://20.81.164.199:8888/update.exe</url>
     <url>http://23.92.130.154:57528/bin.sh</url>
+    <url>http://23.95.190.126:8767/h?c=</url>
     <url>http://23.132.164.234/bins/sora.x86</url>
     <url>http://23.160.56.30/p.txt</url>
     <url>http://23.160.56.117/p.txt</url>
+    <url>http://23.227.203.213:8083/npp.nzp</url>
     <url>http://27.8.104.195:39254/bin.sh</url>
     <url>http://27.8.106.26:43235/bin.sh</url>
     <url>http://27.8.106.26:43235/i</url>
@@ -175,6 +244,21 @@
     <url>http://37.235.139.196:41345/bin.sh</url>
     <url>http://37.235.208.107:38625/bin.sh</url>
     <url>http://38.21.70.162:49776/i</url>
+    <url>http://38.33.129.162:14571/jzoxe</url>
+    <url>http://38.33.129.162:49052/swagger/activate/ver2/servlets-examples/cloud/wv4d6q</url>
+    <url>http://38.33.135.99:17296/rmspq</url>
+    <url>http://38.33.135.99:31638/swagger/demonstrate/ver2/v2.04/cloud/s1nc35bj</url>
+    <url>http://38.33.137.145:30585/wmdrb</url>
+    <url>http://38.33.137.145:30858/wmdrb</url>
+    <url>http://38.33.137.163:3083/wmdrb</url>
+    <url>http://38.33.137.163:8083/wmdrb</url>
+    <url>http://38.33.137.165:3083/wmdrb</url>
+    <url>http://38.33.137.165:3085/wmdrb</url>
+    <url>http://38.33.137.165:21053/swagger/define/ver2/v4.01/cloud/xlnz7</url>
+    <url>http://38.33.137.165:21053/swagger/display/ver2/v9.26/cloud/2a8ge</url>
+    <url>http://38.33.137.165:30838/wmdrb</url>
+    <url>http://38.33.137.165:30853/wmdrb</url>
+    <url>http://38.33.137.165:30858/wmdrb</url>
     <url>http://38.54.122.155/lmaowtf/loligang.arm</url>
     <url>http://38.54.122.155/lmaowtf/loligang.arm5</url>
     <url>http://38.54.122.155/lmaowtf/loligang.arm6</url>
@@ -186,6 +270,8 @@
     <url>http://38.54.122.155/lmaowtf/loligang.sh4</url>
     <url>http://38.54.122.155/lmaowtf/loligang.x86</url>
     <url>http://38.55.106.173:8000/update.bin</url>
+    <url>http://38.55.133.238:32002/api/installer/download?sheetid=dbjb5cm1gay&amp;platform=win32&amp;kind=ps1</url>
+    <url>http://38.55.133.238:32002?sheetid=dbjb5cm1gay&amp;platform=win32&amp;kind=ps1</url>
     <url>http://38.60.134.241/arm</url>
     <url>http://38.60.134.241/arm5</url>
     <url>http://38.60.134.241/arm6</url>
@@ -200,6 +286,7 @@
     <url>http://38.60.134.241/x86_64</url>
     <url>http://38.60.216.200/arm7</url>
     <url>http://38.60.216.200/ppc</url>
+    <url>http://38.60.235.144:8000/systemb.exe</url>
     <url>http://38.124.152.33/huhu/titanjr.arc</url>
     <url>http://38.124.152.33/huhu/titanjr.arm</url>
     <url>http://38.124.152.33/huhu/titanjr.arm5</url>
@@ -218,6 +305,7 @@
     <url>http://38.147.172.196/02.08.2022.exe</url>
     <url>http://38.148.203.82:20000/02.08.2022.exe</url>
     <url>http://38.181.144.47:8080/02.08.2022.exe</url>
+    <url>http://38.242.137.130:7000/get/j4i2bwp1pd/netsrv.exe</url>
     <url>http://38.246.253.93:82/02.08.2022.exe</url>
     <url>http://39.61.41.77:54737/i</url>
     <url>http://39.65.94.66:41362/bin.sh</url>
@@ -263,6 +351,12 @@
     <url>http://39.90.151.250:49920/i</url>
     <url>http://39.90.186.84:56307/bin.sh</url>
     <url>http://39.107.242.130:52012/02.08.2022.exe</url>
+    <url>http://39.109.109.18/t1</url>
+    <url>http://39.109.109.18/t2</url>
+    <url>http://39.109.109.18/t3</url>
+    <url>http://39.109.109.18/t9</url>
+    <url>http://39.109.109.18:8088/cb2</url>
+    <url>http://39.109.109.18:8088/cbtest</url>
     <url>http://39.185.221.169:46862/bin.sh</url>
     <url>http://41.110.181.226:43473/i</url>
     <url>http://41.110.181.226:45208/bin.sh</url>
@@ -692,9 +786,28 @@
     <url>http://43.156.137.45/invoke-xxxtcp.ps1</url>
     <url>http://43.156.137.45/update</url>
     <url>http://43.156.137.45/update.ps1</url>
+    <url>http://43.165.186.129/d.bat</url>
+    <url>http://43.165.186.129/wl.exe</url>
+    <url>http://43.240.222.129:8080/serverr.exe</url>
     <url>http://45.14.244.124/dsa.msi</url>
     <url>http://45.38.20.114/maybe.exe</url>
+    <url>http://45.39.198.18</url>
+    <url>http://45.39.198.18/install.ps1</url>
+    <url>http://45.39.198.18/persist.ps1</url>
+    <url>http://45.39.198.18/px</url>
+    <url>http://45.39.198.18/xmrig2.exe</url>
+    <url>http://45.39.198.18/xmrig2.exe.gz</url>
+    <url>http://45.39.198.18:8081/diag.ps1</url>
+    <url>http://45.39.198.18:8081/install.ps1</url>
+    <url>http://45.39.198.18:8081/px</url>
+    <url>http://45.39.198.18:8081/xmrig.exe</url>
+    <url>http://45.39.198.18:8081/xmrig.exe.gz</url>
+    <url>http://45.39.198.18:8081/xmrig2.exe</url>
+    <url>http://45.39.198.18:8081/xmrig2.exe.gz</url>
     <url>http://45.42.160.55/</url>
+    <url>http://45.61.129.114/o.dat</url>
+    <url>http://45.67.86.85/client_console.exe</url>
+    <url>http://45.82.101.9:8060/prvt2k7.exe</url>
     <url>http://45.83.207.105/bins/xnxnxnxnxnxnxnxnx86_64xnxn</url>
     <url>http://45.83.207.105/hidechaotic/ub8ehjsepafc9fyqzit6.arm</url>
     <url>http://45.83.207.105/hidechaotic/ub8ehjsepafc9fyqzit6.arm5</url>
@@ -706,6 +819,7 @@
     <url>http://45.83.207.105/hidechaotic/ub8ehjsepafc9fyqzit6.sh4</url>
     <url>http://45.83.207.105/hidechaotic/ub8ehjsepafc9fyqzit6.spc</url>
     <url>http://45.83.207.105/hidechaotic/ub8ehjsepafc9fyqzit6.x86_64</url>
+    <url>http://45.86.68.64/1.ps1</url>
     <url>http://45.86.86.221/config.json</url>
     <url>http://45.86.86.221/xmrig</url>
     <url>http://45.91.202.195:4173/zazapaza.exe</url>
@@ -767,9 +881,12 @@
     <url>http://45.194.92.30/bins/pmips</url>
     <url>http://45.194.92.30/bins/pmpsl</url>
     <url>http://45.227.252.44:443/agent.ashx</url>
+    <url>http://45.227.254.63:8899/printspoofer2.exe</url>
     <url>http://45.230.66.127:11785/mozi.m</url>
     <url>http://45.231.145.15:53579/bin.sh</url>
+    <url>http://45.248.9.172:8518/image/tools/cve.exe</url>
     <url>http://45.249.208.252:3334/02.08.2022.exe</url>
+    <url>http://46.36.35.71:8899/font.exe</url>
     <url>http://46.101.139.173/main/dist/aoip</url>
     <url>http://46.101.139.173/main/dist/avatar.php</url>
     <url>http://46.101.139.173/main/dist/viewstate.php</url>
@@ -833,6 +950,8 @@
     <url>http://50.21.181.195/snoopy.sh</url>
     <url>http://50.217.49.93:31800/.i</url>
     <url>http://51.81.104.115/nuts/poop</url>
+    <url>http://51.146.240.30/vmware.exe</url>
+    <url>http://52.247.250.166/</url>
     <url>http://54.67.45.193/ptj</url>
     <url>http://57.129.43.204:13339/termite/57.129.43.204:13337</url>
     <url>http://58.47.65.108:51752/bin.sh</url>
@@ -866,6 +985,7 @@
     <url>http://59.94.116.3:47826/i</url>
     <url>http://59.95.129.188:56244/bin.sh</url>
     <url>http://59.95.129.188:56244/i</url>
+    <url>http://59.96.60.100:6767/f</url>
     <url>http://59.96.136.148:42960/bin.sh</url>
     <url>http://59.96.136.249:43921/bin.sh</url>
     <url>http://59.96.136.249:43921/i</url>
@@ -1098,6 +1218,14 @@
     <url>http://62.60.232.42/mpsl</url>
     <url>http://63.47.210.149/info.zip</url>
     <url>http://64.20.142.214:54293/bin.sh</url>
+    <url>http://64.83.17.253:8000/nx.aspx</url>
+    <url>http://64.83.17.253:8000/t.txt</url>
+    <url>http://64.83.17.253:8000/t1/d.bin</url>
+    <url>http://64.83.17.253:8000/t1/l.ps1</url>
+    <url>http://64.83.17.253:8080/nx.aspx</url>
+    <url>http://64.120.92.37/py2bd/c2py-v5.22.zip</url>
+    <url>http://64.120.92.37/py2bd/install_user.ps1</url>
+    <url>http://64.178.113.197:666/xmrigccall/jer1.exe</url>
     <url>http://64.188.64.41/cameron/skye/manderfeld/arc</url>
     <url>http://64.188.64.41/cameron/skye/manderfeld/arm4</url>
     <url>http://64.188.64.41/cameron/skye/manderfeld/arm5</url>
@@ -1125,6 +1253,7 @@
     <url>http://64.226.91.31/huhu/titanjr.ppc</url>
     <url>http://65.21.27.205:82/photo.scr</url>
     <url>http://65.87.7.44/update</url>
+    <url>http://66.154.101.49:40000/4ohh</url>
     <url>http://66.179.93.123/wtf/bongripz/arm</url>
     <url>http://66.179.93.123/wtf/bongripz/arm5</url>
     <url>http://66.179.93.123/wtf/bongripz/arm6</url>
@@ -1133,6 +1262,8 @@
     <url>http://66.179.93.123/wtf/bongripz/x86_64</url>
     <url>http://69.30.232.227:443/cm</url>
     <url>http://69.157.147.16:58277/i</url>
+    <url>http://70.34.206.199:8000/w.aspx</url>
+    <url>http://70.34.206.199:8000/w.sharpaspx</url>
     <url>http://70.45.151.28/photo.scr</url>
     <url>http://71.104.46.31:43168/i</url>
     <url>http://72.221.14.227/info.zip</url>
@@ -1147,6 +1278,9 @@
     <url>http://77.236.74.65:43334/bin.sh</url>
     <url>http://77.236.74.65:52449/bin.sh</url>
     <url>http://77.236.74.65:52449/i</url>
+    <url>http://77.239.124.139:6477</url>
+    <url>http://77.239.124.139:6488</url>
+    <url>http://77.239.124.139:6488/v1/bootstrap</url>
     <url>http://77.247.88.124:55628/i</url>
     <url>http://78.26.11.253:55910/i</url>
     <url>http://78.29.50.238:35534/bin.sh</url>
@@ -1176,6 +1310,7 @@
     <url>http://78.153.140.92/b1n/edu.mpsl</url>
     <url>http://78.165.124.29:50375/i</url>
     <url>http://78.165.255.33:50375/mozi.m</url>
+    <url>http://79.124.60.210:8099/s.ashx</url>
     <url>http://79.137.196.144/</url>
     <url>http://79.175.42.18:46125/</url>
     <url>http://80.87.206.0/bins/xnxnxnxnxnxnxnxnaarch64xnxn</url>
@@ -1214,6 +1349,9 @@
     <url>http://82.221.139.173:49180/bins/win.x86_64</url>
     <url>http://83.219.1.198:59754/bin.sh</url>
     <url>http://83.224.155.252/sshd</url>
+    <url>http://83.229.120.114:8999/swt</url>
+    <url>http://84.32.70.155:23457/rs_32efff721d97.exe</url>
+    <url>http://84.32.70.155:23457/rs_pool_000.exe</url>
     <url>http://84.200.87.36/faith</url>
     <url>http://84.200.87.36/nexuscorp.arm</url>
     <url>http://84.200.87.36/nexuscorp.arm5</url>
@@ -1281,6 +1419,9 @@
     <url>http://86.54.42.154/mirai.mips</url>
     <url>http://86.132.64.234:81/sshd</url>
     <url>http://87.4.91.2:34814/.i</url>
+    <url>http://87.83.64.13:8099/webgrease.ext.dll</url>
+    <url>http://87.118.88.159:8000/ssr/chrome-1.exe</url>
+    <url>http://87.118.88.159:8000/ssr/lake</url>
     <url>http://87.120.84.39/txt/xxdquuorm1vd3an.exe</url>
     <url>http://87.121.84.11/cat.sh</url>
     <url>http://87.121.84.11/iran.aarch64</url>
@@ -1365,14 +1506,19 @@
     <url>http://88.247.65.122:46874/i</url>
     <url>http://89.21.194.49:37439/i</url>
     <url>http://89.32.41.193/main_arm7</url>
+    <url>http://89.39.66.235:80/download/explorer.bat</url>
     <url>http://89.44.183.249:4242/i</url>
     <url>http://89.125.152.38/1.sh</url>
     <url>http://89.125.152.38/xfit.sh</url>
     <url>http://89.125.152.38/xfitaarch.sh</url>
     <url>http://89.125.152.38/xmss</url>
+    <url>http://89.180.86.231:8085/get/4yprxw6wql/netsrv.exe</url>
     <url>http://90.174.92.184:13394/i</url>
     <url>http://91.80.137.98/sshd</url>
     <url>http://91.80.169.155/sshd</url>
+    <url>http://91.92.43.233:90</url>
+    <url>http://91.92.43.233:9091/download/svchost.exe</url>
+    <url>http://91.92.43.233:9091/download/svhost.exe</url>
     <url>http://91.92.46.177/fb17b992e820fd55.php</url>
     <url>http://91.92.240.251/001010102020120254563/sumrak.arm</url>
     <url>http://91.92.240.251/001010102020120254563/sumrak.arm5</url>
@@ -1415,6 +1561,7 @@
     <url>http://91.215.85.189/dropper.apk</url>
     <url>http://91.220.69.49:44828/i</url>
     <url>http://92.18.77.112:5992/i</url>
+    <url>http://92.44.163.16:80/m51.exe</url>
     <url>http://92.118.112.100:88/ca</url>
     <url>http://93.88.204.7/karm</url>
     <url>http://93.88.204.7/karm5</url>
@@ -1430,6 +1577,7 @@
     <url>http://94.156.152.67/pay</url>
     <url>http://94.156.152.67/yarn</url>
     <url>http://94.159.113.37/ssd.png</url>
+    <url>http://94.183.156.20.sslip.io/miner/guard.ps1</url>
     <url>http://94.230.141.123:44094/bin.sh</url>
     <url>http://94.230.141.123:44094/i</url>
     <url>http://94.241.47.7:38784/i</url>
@@ -1445,11 +1593,15 @@
     <url>http://95.91.4.185:12322/video.lnk</url>
     <url>http://95.104.22.168:60621/i</url>
     <url>http://95.164.17.212/best.msi</url>
+    <url>http://95.179.136.140:8080/sv1.dat</url>
+    <url>http://95.179.136.140:8443/w</url>
     <url>http://96.125.128.58:47967/bin.sh</url>
     <url>http://96.125.128.58:47967/i</url>
     <url>http://101.35.40.78/visit.js</url>
     <url>http://101.43.96.246/j.ad</url>
     <url>http://102.214.109.147:59506/i</url>
+    <url>http://102.220.160.82/nxd.aspx</url>
+    <url>http://102.220.160.82/nxploited.aspx</url>
     <url>http://103.26.14.91:8099/pixel.gif</url>
     <url>http://103.27.157.202/bupumogic</url>
     <url>http://103.27.157.202/default</url>
@@ -1491,6 +1643,7 @@
     <url>http://103.77.241.135/main_mips</url>
     <url>http://103.77.241.135/main_mipsel</url>
     <url>http://103.77.241.135/mpsl</url>
+    <url>http://103.85.20.214:20000/printspoofer64.exe</url>
     <url>http://103.116.52.219/arm5</url>
     <url>http://103.116.52.219/arm6</url>
     <url>http://103.116.52.219/debug.dbg</url>
@@ -1503,8 +1656,10 @@
     <url>http://103.116.52.219/spc</url>
     <url>http://103.116.52.219/x86</url>
     <url>http://103.116.52.219/x86_64</url>
+    <url>http://103.121.91.75/w</url>
     <url>http://103.121.93.78:2323/1.bin</url>
     <url>http://103.121.93.78:2323/kernel32.exe</url>
+    <url>http://103.142.212.35/up.bin</url>
     <url>http://103.149.29.38/arm</url>
     <url>http://103.149.29.38/arm4</url>
     <url>http://103.149.29.38/curl.sh</url>
@@ -1519,6 +1674,11 @@
     <url>http://103.149.182.33:51089/ms.msi</url>
     <url>http://103.160.130.8:34024/bin.sh</url>
     <url>http://103.160.130.8:34024/i</url>
+    <url>http://103.161.118.107/sys/sihosts.exe</url>
+    <url>http://103.163.66.187/static/a8f3c2.txt</url>
+    <url>http://103.169.206.73/sys/abc.txt</url>
+    <url>http://103.169.206.73/sys/cba.txt</url>
+    <url>http://103.169.206.73/sys/dll.exe</url>
     <url>http://103.187.26.176/a78550e6101938c7f5e8bfb170db4db2/command.asp</url>
     <url>http://103.187.26.176/a78550e6101938c7f5e8bfb170db4db2/listen.asp</url>
     <url>http://103.187.26.176/a78550e6101938c7f5e8bfb170db4db2/result.asp</url>
@@ -1530,6 +1690,7 @@
     <url>http://104.193.63.208:43389/bin.sh</url>
     <url>http://104.193.63.208:43389/i</url>
     <url>http://104.223.123.137:30004/file.exe</url>
+    <url>http://104.233.151.35/is/psl.exe</url>
     <url>http://106.38.201.51:8001/jquery-3.3.1.min.js</url>
     <url>http://106.40.66.159:57353/bin.sh</url>
     <url>http://106.40.66.159:57353/i</url>
@@ -1537,6 +1698,7 @@
     <url>http://106.41.138.93:35281/bin.sh</url>
     <url>http://106.41.138.93:35281/i</url>
     <url>http://106.52.154.100:8888/supershell/login</url>
+    <url>http://106.54.13.23:8080/lnw/04998b481f41ea8121aea8fc2a7fbafc</url>
     <url>http://106.57.1.25:38459/bin.sh</url>
     <url>http://106.57.1.25:38459/i</url>
     <url>http://106.58.23.242:53859/bin.sh</url>
@@ -1860,6 +2022,7 @@
     <url>http://111.70.13.127:41938/i</url>
     <url>http://111.91.163.46:51818/i</url>
     <url>http://111.92.243.40/02.08.2022.exe</url>
+    <url>http://111.93.127.58/k7fq2m_b64.txt</url>
     <url>http://111.127.225.11:42756/i</url>
     <url>http://111.230.44.208/en_us/all.js</url>
     <url>http://111.231.15.198/j.ad</url>
@@ -1935,6 +2098,7 @@
     <url>http://112.248.254.201:41426/i</url>
     <url>http://112.249.57.63:58202/bin.sh</url>
     <url>http://112.249.176.236:36057/i</url>
+    <url>http://113.44.130.39:8087/swt</url>
     <url>http://113.189.104.62:9989/info.zip</url>
     <url>http://113.189.104.62:9989/photo.scr</url>
     <url>http://113.189.104.62:9989/video.scr</url>
@@ -2320,6 +2484,8 @@
     <url>http://115.215.241.128:8081/av.scr</url>
     <url>http://115.215.241.128:8081/photo.scr</url>
     <url>http://115.215.241.128:8081/video.scr</url>
+    <url>http://115.231.176.128:7878/windows_time_update.exe</url>
+    <url>http://115.231.176.128:7899/swt</url>
     <url>http://116.2.33.36:46171/i</url>
     <url>http://116.138.97.165:60344/bin.sh</url>
     <url>http://116.138.114.21:41962/i</url>
@@ -2518,6 +2684,7 @@
     <url>http://117.223.141.100:36426/i</url>
     <url>http://117.223.142.176:54988/bin.sh</url>
     <url>http://117.235.109.75:48283/bin.sh</url>
+    <url>http://117.238.234.161/healthcheck.exe</url>
     <url>http://117.241.48.244:57214/i</url>
     <url>http://117.241.61.59:37270/bin.sh</url>
     <url>http://117.241.80.197:50985/bin.sh</url>
@@ -2562,6 +2729,7 @@
     <url>http://118.232.137.101:50414/i</url>
     <url>http://118.232.137.101:52650/i</url>
     <url>http://118.251.20.110:55194/bin.sh</url>
+    <url>http://119.17.197.60/:nx/nxx/nx142748.aspx</url>
     <url>http://119.29.59.103:99/dbghelp.dll</url>
     <url>http://119.109.163.68:34258/i</url>
     <url>http://119.109.229.63:39953/bin.sh</url>
@@ -2915,6 +3083,7 @@
     <url>http://124.133.189.146:50758/bin.sh</url>
     <url>http://124.133.243.12:48009/bin.sh</url>
     <url>http://124.135.173.254:38742/i</url>
+    <url>http://124.222.21.29:443/swt</url>
     <url>http://124.223.191.245:99/buding/dbghelp.dll</url>
     <url>http://124.223.191.245:99/buding/unins000.exe</url>
     <url>http://125.40.1.42:42749/bin.sh</url>
@@ -3239,7 +3408,29 @@
     <url>http://130.12.180.176/mips</url>
     <url>http://130.12.180.176/mipseb</url>
     <url>http://130.12.180.176/mpsl</url>
+    <url>http://130.12.182.25:8080/agent.exe</url>
+    <url>http://130.12.182.25:8080/win</url>
+    <url>http://130.12.182.25:8080/winhost.exe</url>
+    <url>http://130.94.16.173/iis.php?put=1</url>
+    <url>http://130.94.16.173/ip.php?segs=1</url>
+    <url>http://130.94.16.173/look/jvcfg_domain.json</url>
+    <url>http://130.94.16.173/look/scchunks/sc_0</url>
+    <url>http://130.94.92.168/test.txt</url>
+    <url>http://130.94.92.168:18080/godpotato-net4.exe</url>
+    <url>http://130.94.109.54/i.ps1</url>
+    <url>http://130.94.109.54/x.ps1</url>
+    <url>http://132.243.166.7/vmware.exe</url>
+    <url>http://132.243.175.146/hh.exe</url>
+    <url>http://132.243.175.158</url>
     <url>http://132.243.175.158:5004</url>
+    <url>http://132.243.175.158:5004/api/v1/handshake</url>
+    <url>http://132.243.175.158:5004/api/v1/init</url>
+    <url>http://132.243.175.158:8008</url>
+    <url>http://132.243.175.158:8008/filebase64</url>
+    <url>http://132.243.175.158:8008/finalnimagent.exe</url>
+    <url>http://134.255.225.217:8082/get/9ba1ysbqj8/sb.bat</url>
+    <url>http://134.255.225.217:8082/get/iqudphfmpa/tesst.json</url>
+    <url>http://134.255.225.217:8082/get/uicanwxeuj/netsrv.exe</url>
     <url>http://135.225.120.199/ssh.sh</url>
     <url>http://135.225.120.199/vye32gss2g38ekhmakrlddjgrnf2ybt4/fgx8snca4txepa.arc</url>
     <url>http://135.225.120.199/vye32gss2g38ekhmakrlddjgrnf2ybt4/fgx8snca4txepa.arm</url>
@@ -3255,6 +3446,8 @@
     <url>http://135.225.120.199/vye32gss2g38ekhmakrlddjgrnf2ybt4/fgx8snca4txepa.spc</url>
     <url>http://135.225.120.199/vye32gss2g38ekhmakrlddjgrnf2ybt4/fgx8snca4txepa.x86</url>
     <url>http://135.225.120.199/vye32gss2g38ekhmakrlddjgrnf2ybt4/fgx8snca4txepa.x86_64</url>
+    <url>http://136.244.112.248:4444/a.txt</url>
+    <url>http://136.244.112.248:4444/we3b.exe</url>
     <url>http://138.204.196.254:52686/i</url>
     <url>http://138.204.196.254:53159/bin.sh</url>
     <url>http://138.204.196.254:53159/i</url>
@@ -3262,6 +3455,7 @@
     <url>http://139.9.105.56:8033/updates.rss</url>
     <url>http://139.162.179.170:8080</url>
     <url>http://139.180.136.28:8888/image/ixsbjoskppq</url>
+    <url>http://140.235.39.236/u</url>
     <url>http://141.11.228.172/a/wget.sh</url>
     <url>http://143.20.37.250/fantazy.m68k</url>
     <url>http://143.20.79.19/arm</url>
@@ -3287,20 +3481,59 @@
     <url>http://143.20.185.78/x86</url>
     <url>http://143.20.185.78/x86_64</url>
     <url>http://143.20.185.93/build.sh</url>
+    <url>http://143.198.171.155/hello.png</url>
+    <url>http://143.246.58.21:8081/install.ps1</url>
+    <url>http://144.31.6.10:7444/api/v1/data</url>
     <url>http://144.48.121.4:60286/i</url>
+    <url>http://144.76.60.58:8500/mydqbfveiw/caonimabi.txt</url>
     <url>http://144.172.112.247:8001/02.08.2022.exe</url>
     <url>http://144.208.127.145/logout.php</url>
+    <url>http://144.208.127.163:12357/softwareupdates.exe</url>
+    <url>http://144.208.127.163:51498/79/sspicli.dll</url>
+    <url>http://144.208.127.163:51498/softwareupdates.exe</url>
+    <url>http://144.208.127.163:54346/1/sspicli.dll</url>
+    <url>http://144.208.127.163:54346/9/sspicli.dll</url>
+    <url>http://144.208.127.163:58129/85/sspicli.dll</url>
+    <url>http://144.208.127.163:58129/softwareupdates.exe</url>
     <url>http://146.0.74.122/001010101010010110101011101010101101010111010101/debug</url>
     <url>http://146.0.74.122/1.sh</url>
+    <url>http://146.19.69.62:8080/110.exe</url>
+    <url>http://146.19.69.62:8080/xm27.bin</url>
+    <url>http://146.19.69.62:8080/xmrig.zip</url>
     <url>http://146.103.53.43/sakura.sh</url>
     <url>http://147.45.179.181/assets/%d0%a0%d0%b0%d0%b4%d0%b0%d1%80%20%d0%94%d0%9f%d0%a1.apk</url>
     <url>http://148.135.72.115/_/scs/mail-static/_/js/</url>
+    <url>http://149.56.17.168:8384/t/9bafd61523102b2ea0501f3a7b56f53a547aecbee3e5d180aaa85c265ae9aef5/</url>
+    <url>http://149.56.17.168:8384/t/9bafd61523102b2ea0501f3a7b56f53a547aecbee3e5d180aaa85c265ae9aef5/administrator_svc.ps1</url>
+    <url>http://149.56.17.168:8384/t/9bafd61523102b2ea0501f3a7b56f53a547aecbee3e5d180aaa85c265ae9aef5/efsruntime.cs.gz?v=904f2ba6d5a4d7d1</url>
+    <url>http://149.56.17.168:8384/t/9bafd61523102b2ea0501f3a7b56f53a547aecbee3e5d180aaa85c265ae9aef5/recovery-stage.ps1</url>
+    <url>http://149.56.17.168:8384/u/9bafd61523102b2ea0501f3a7b56f53a547aecbee3e5d180aaa85c265ae9aef5/administrator_svc-result.json</url>
+    <url>http://149.56.17.168:8384/u/9bafd61523102b2ea0501f3a7b56f53a547aecbee3e5d180aaa85c265ae9aef5/recovery-stage.err</url>
+    <url>http://149.56.17.168:8384/u/9bafd61523102b2ea0501f3a7b56f53a547aecbee3e5d180aaa85c265ae9aef5/recovery-stage.ok</url>
+    <url>http://149.104.31.205/_u/a7f3c9e2d1b6e40c/dll/210.61.153.169.src</url>
+    <url>http://149.104.78.225:8888/console.exe</url>
+    <url>http://149.104.78.225:8888/godpoto.exe</url>
+    <url>http://149.104.78.225:44482/dl/14f853f47839f2b6</url>
+    <url>http://149.104.83.63/1.ps1</url>
+    <url>http://149.104.83.63/i.ps1</url>
+    <url>http://149.104.83.63/x.ps1</url>
+    <url>http://149.104.111.71/hit</url>
+    <url>http://149.104.111.71/nw.exe</url>
+    <url>http://149.104.111.71/x</url>
+    <url>http://149.104.111.81/hit</url>
+    <url>http://149.104.111.81/nw.exe</url>
+    <url>http://149.104.111.81/nw2.exe</url>
+    <url>http://149.104.111.81/x</url>
+    <url>http://149.104.111.81/x/f3f4236301</url>
+    <url>http://149.104.111.81/x/fa37eeab</url>
+    <url>http://149.104.111.81/xt/</url>
     <url>http://151.237.36.1:4940/photo.lnk</url>
     <url>http://151.237.67.1:4215/av.lnk</url>
     <url>http://151.237.67.1:4215/video.lnk</url>
     <url>http://151.237.67.1:8443/photo.lnk</url>
     <url>http://151.237.67.1:8443/video.lnk</url>
     <url>http://151.240.151.15</url>
+    <url>http://151.243.18.14:8000/svchoost.exe</url>
     <url>http://151.243.109.71/chernobyl.arm5</url>
     <url>http://151.243.109.71/chernobyl.arm7</url>
     <url>http://151.243.109.71/chernobyl.i586</url>
@@ -3315,15 +3548,26 @@
     <url>http://152.42.181.59:8001/main.vbs</url>
     <url>http://152.42.181.59:8001/tuananh.ps1</url>
     <url>http://152.42.181.59:8001/tuananh.vbs</url>
+    <url>http://152.89.168.220:8088/bs.aspx</url>
+    <url>http://152.89.168.220:8088/bs.php</url>
+    <url>http://153.126.164.182:443/update.exe</url>
+    <url>http://154.66.106.155:8080/msedge.exe</url>
     <url>http://154.84.212.18:20781/</url>
     <url>http://154.92.18.103/ie9compatviewlist.xml</url>
     <url>http://154.242.1.16:53703/bin.sh</url>
     <url>http://154.242.1.16:53703/i</url>
+    <url>http://155.117.98.101:2234/cve.exe</url>
     <url>http://155.138.230.16/bins/mips</url>
     <url>http://155.138.230.16/bins/mipsel</url>
+    <url>http://156.229.27.131/plink.exe</url>
     <url>http://156.238.229.25:8889/beacon.bin</url>
     <url>http://156.238.229.25:8889/buildshellcode.exe</url>
     <url>http://156.238.229.25:8889/oci.dll</url>
+    <url>http://156.246.93.111/insta</url>
+    <url>http://156.246.93.111/install.ps1</url>
+    <url>http://156.246.93.111:8081</url>
+    <url>http://156.246.93.111:8081/install.ps1</url>
+    <url>http://156.246.93.156/nemesiis</url>
     <url>http://157.255.22.43:9091/photo.lnk</url>
     <url>http://158.94.208.27/arm4</url>
     <url>http://158.94.208.27/arm5</url>
@@ -3358,15 +3602,25 @@
     <url>http://158.108.82.16/bins/sora.spc</url>
     <url>http://158.108.82.16/bins/sora.x86</url>
     <url>http://158.108.82.16/bins/sora.x86_64</url>
+    <url>http://158.247.202.78/administrators_authorized_keys</url>
+    <url>http://159.65.135.219/cache/fonts.bin</url>
+    <url>http://160.30.50.123/run.ps1</url>
+    <url>http://160.119.71.127/bins/win.exe</url>
+    <url>http://162.35.108.23/agent.png</url>
+    <url>http://162.35.108.23/runtime.png</url>
     <url>http://165.154.226.142:9999/02.08.2022.exe</url>
     <url>http://165.154.226.142:10080/02.08.2022.exe</url>
     <url>http://167.86.108.237/av.lnk</url>
     <url>http://167.86.108.237/photo.lnk</url>
     <url>http://167.172.107.164:8888/supershell/login/</url>
+    <url>http://167.172.148.209:80/7d7f94ffc8.ps1</url>
     <url>http://168.195.7.105:43167/i</url>
     <url>http://168.195.7.105:53728/i</url>
     <url>http://170.0.60.61:43489/bin.sh</url>
     <url>http://170.0.60.61:56765/bin.sh</url>
+    <url>http://170.39.193.185:8000/ssr/chrome-1.exe</url>
+    <url>http://170.39.193.185:8000/ssr/chrome-2.exe</url>
+    <url>http://170.39.193.185:8000/ssr/lake</url>
     <url>http://170.84.134.195:41364/i</url>
     <url>http://171.116.177.50:38035/bin.sh</url>
     <url>http://171.116.177.50:38035/i</url>
@@ -3509,6 +3763,7 @@
     <url>http://177.61.176.110:44877/bin.sh</url>
     <url>http://177.61.176.110:44877/i</url>
     <url>http://177.129.17.69:17427/i</url>
+    <url>http://177.231.251.14:8080/m25.exe</url>
     <url>http://178.16.54.109/sodola</url>
     <url>http://178.16.55.25/bcbb13c7c8984290857b.php</url>
     <url>http://178.16.55.189/files/380743829/ufocvam.exe</url>
@@ -3571,9 +3826,18 @@
     <url>http://178.141.221.107:47439/i</url>
     <url>http://178.161.163.123:14361/i</url>
     <url>http://178.215.224.252/v10/ukyh.php</url>
+    <url>http://179.43.175.22.nip.io/dl/avkiller_2d.zip</url>
+    <url>http://179.43.183.154/dl/nk_fud_multi4.exe</url>
+    <url>http://179.43.183.154/httpdl/nk_fud_a.exe</url>
     <url>http://179.60.149.194:8080/fdgjsdmt</url>
+    <url>http://180.71.194.241:1999/</url>
+    <url>http://180.71.194.241:1999/c</url>
+    <url>http://180.71.194.241:1999/f</url>
+    <url>http://180.71.194.241:1999/s</url>
     <url>http://180.71.194.241:4999/s</url>
     <url>http://180.71.194.241:5999/s</url>
+    <url>http://180.71.194.241:6999/s</url>
+    <url>http://180.71.194.241:9999/s</url>
     <url>http://180.106.31.82:33718/bin.sh</url>
     <url>http://180.106.31.82:33718/i</url>
     <url>http://180.115.68.35:53119/bin.sh</url>
@@ -3837,12 +4101,15 @@
     <url>http://182.146.222.239:53465/i</url>
     <url>http://182.146.222.245:55841/bin.sh</url>
     <url>http://182.244.47.8:43566/i</url>
+    <url>http://182.254.155.85/gbl29.dat</url>
+    <url>http://182.255.88.100/install-1.bat</url>
     <url>http://183.23.130.217:40361/i</url>
     <url>http://183.23.131.57:55392/bin.sh</url>
     <url>http://183.23.131.57:55392/i</url>
     <url>http://183.185.182.83:38035/bin.sh</url>
     <url>http://183.191.183.118:38035/bin.sh</url>
     <url>http://183.191.183.118:38035/i</url>
+    <url>http://185.23.253.98/uploader.aspx</url>
     <url>http://185.46.17.62:54035/i</url>
     <url>http://185.95.156.22/</url>
     <url>http://185.121.14.176/arm7</url>
@@ -3870,6 +4137,10 @@
     <url>http://185.146.146.220:9989/av.lnk</url>
     <url>http://185.147.124.40/capcha.html</url>
     <url>http://185.177.239.247</url>
+    <url>http://185.194.53.220/s/i442tok9f3a2b/printspoofer64.exe</url>
+    <url>http://185.194.53.220:443/s/i442tok9f3a2b/printspoofer64.exe</url>
+    <url>http://185.194.53.220:8787/</url>
+    <url>http://185.194.53.220:8787/s/fwglkjh0d0zrpmdkm-wtk3q2iqzl7i_s/printspoofer64.exe</url>
     <url>http://185.196.11.126/wget.sh</url>
     <url>http://185.196.11.133/quasar_shellcode.bin</url>
     <url>http://185.208.158.242/arm5</url>
@@ -3877,6 +4148,7 @@
     <url>http://185.208.158.242/massload</url>
     <url>http://185.208.158.242/mipsel</url>
     <url>http://185.208.158.242/mpsl</url>
+    <url>http://185.211.100.226:1234/cheshi.exe</url>
     <url>http://185.221.21.27/bins/hoho.arm</url>
     <url>http://185.221.21.27/bins/hoho.arm5</url>
     <url>http://185.221.21.27/bins/hoho.arm6</url>
@@ -3937,9 +4209,12 @@
     <url>http://188.119.113.152/citroen.msi</url>
     <url>http://188.119.113.152/x64_stealth.dll</url>
     <url>http://188.150.21.103:54253/bin.sh</url>
+    <url>http://188.166.25.149:9001/probe</url>
+    <url>http://188.166.79.240/admin.png</url>
     <url>http://189.3.141.242:17459/</url>
     <url>http://189.56.202.86:40346/bin.sh</url>
     <url>http://189.56.202.86:40346/i</url>
+    <url>http://189.172.26.35/</url>
     <url>http://190.55.22.176:57093/bin.sh</url>
     <url>http://190.55.22.176:57093/i</url>
     <url>http://190.55.22.176:58886/bin.sh</url>
@@ -3947,6 +4222,15 @@
     <url>http://191.25.199.205/av.scr</url>
     <url>http://191.25.199.205/info.zip</url>
     <url>http://191.25.199.205/video.scr</url>
+    <url>http://192.0.2.12/opc?d=5afe55dc295ab867b844c4965115d629.add6bf00bf8f69f503cff52c5b0f95fa74d9dd1944489b93a50b64bf.2oc.contentkeeper.io&amp;data=u2fsdgvkx18epmbhoncq+2zgyijt1cwpbrusfi3lhlm+4rxfzq5xle9mkshe</url>
+    <url>http://192.0.2.12/opc?d=363bb0b8a49ca8fa3b41e924b9903115.0f0f3be292a3ed23244a9c8a3a68f2339d120f2acc04502a35d5d523.2oc.contentkeeper.io&amp;data=u2fsdgvkx1+iumzjlkjoco3nftstfhey+px3rg7vpywo5gr3rylltcihbheu</url>
+    <url>http://192.0.2.12/opc?d=363bb0b8a49ca8fa3b41e924b9903115.0f0f3be292a3ed23244a9c8a3a68f2339d120f2acc04502a35d5d523.2oc.contentkeeper.io&amp;data=u2fsdgvkx1+nknrkw+zdbdh6eqrfapcxeh1y9fy0kixpbnurdawpokwbpcwt</url>
+    <url>http://192.0.2.12/opc?d=363bb0b8a49ca8fa3b41e924b9903115.0f0f3be292a3ed23244a9c8a3a68f2339d120f2acc04502a35d5d523.2oc.contentkeeper.io&amp;data=u2fsdgvkx1+pcswpn2nd8q/f6pp9qpzirvz6yfm4cbnweihwezeoijlgpkda</url>
+    <url>http://192.0.2.12/opc?d=363bb0b8a49ca8fa3b41e924b9903115.0f0f3be292a3ed23244a9c8a3a68f2339d120f2acc04502a35d5d523.2oc.contentkeeper.io&amp;data=u2fsdgvkx18hhrusengxzwfauyowdvjawpaa1lhzdonswcn4urgu1kzmp4yf</url>
+    <url>http://192.0.2.12/opc?d=363bb0b8a49ca8fa3b41e924b9903115.0f0f3be292a3ed23244a9c8a3a68f2339d120f2acc04502a35d5d523.2oc.contentkeeper.io&amp;data=u2fsdgvkx18vb9tpkvfuqjt26l1jxdi0nsapvnuklrbhseemhtni0uwbt9hv</url>
+    <url>http://192.0.2.12/opc?d=363bb0b8a49ca8fa3b41e924b9903115.0f0f3be292a3ed23244a9c8a3a68f2339d120f2acc04502a35d5d523.2oc.contentkeeper.io&amp;data=u2fsdgvkx18xgkzhhyrnjjtg7kjnhzcioe8yrsjzot66snz6cuiluty0ix1p</url>
+    <url>http://192.0.2.12/opc?d=fbc57ebcd14be619831dc24cfc369a16.4d80a9e2efc2106e0be2d0caca6b39ca4a8fafec3a2d345f7559d1b0.2oc.contentkeeper.io&amp;data=u2fsdgvkx19lawe8qvtkn6ckwgcinaps8gxxrjb0miwwml7otjxikcutotzu</url>
+    <url>http://192.0.2.12/opc?d=fbc57ebcd14be619831dc24cfc369a16.4d80a9e2efc2106e0be2d0caca6b39ca4a8fafec3a2d345f7559d1b0.2oc.contentkeeper.io&amp;data=u2fsdgvkx19lfyjmckvcy7tk0v+qkzux1lqid+kmvlj2q0xewekhxs/dqbzp</url>
     <url>http://192.3.220.22/430/dllhost.exe</url>
     <url>http://192.3.220.22/hfxelfswrhrwqbe214.bin</url>
     <url>http://192.3.220.22/xampp/en/cookienetbookinetcahce.hta</url>
@@ -3959,7 +4243,12 @@
     <url>http://193.32.177.192/vpn.msi</url>
     <url>http://193.93.24.22:4000/info.zip</url>
     <url>http://193.134.211.50:443/en_us/all.js</url>
+    <url>http://193.143.1.163/ujdu8jjooue/biweax.php</url>
     <url>http://193.189.171.145:4234/i</url>
+    <url>http://193.239.166.54:81/ip</url>
+    <url>http://193.239.166.54:81/report</url>
+    <url>http://193.239.166.54:81/report.php</url>
+    <url>http://193.239.166.54:81/upsupx3.txt</url>
     <url>http://194.26.192.202/arm.uhavenobotsxd</url>
     <url>http://194.26.192.202/arm5.uhavenobotsxd</url>
     <url>http://194.26.192.202/arm6.uhavenobotsxd</url>
@@ -3968,6 +4257,7 @@
     <url>http://194.26.192.202/x86_32.uhavenobotsxd</url>
     <url>http://194.26.192.202/x86_32.uhavenobotsxddd</url>
     <url>http://194.26.192.202/x86_64.uhavenobotsxd</url>
+    <url>http://194.60.201.40:1795/1hu1.exe</url>
     <url>http://194.106.197.80:22755/bin.sh</url>
     <url>http://194.106.197.80:22755/i</url>
     <url>http://194.106.197.80:49207/i</url>
@@ -4025,6 +4315,8 @@
     <url>http://196.251.107.104/yjgh.exe</url>
     <url>http://196.251.114.38/pages/login.php</url>
     <url>http://197.200.214.131:56986/bin.sh</url>
+    <url>http://197.255.224.29:8384/t/7affcb6575471b63b1db9b39d8aae00928004649fd40ebb9d62efaeef8490be1/capability-stage.ps1</url>
+    <url>http://197.255.224.29:8384/u/7affcb6575471b63b1db9b39d8aae00928004649fd40ebb9d62efaeef8490be1/capability.json</url>
     <url>http://198-144-189-90.cprapid.com/a</url>
     <url>http://198-144-189-90.cprapid.com/b</url>
     <url>http://198-144-189-90.cprapid.com/go</url>
@@ -4041,7 +4333,12 @@
     <url>http://198-144-189-90.cprapid.com/tplink</url>
     <url>http://198.2.75.100:37509/bin.sh</url>
     <url>http://198.23.177.219/siu/pin.php</url>
+    <url>http://198.38.83.6:9001</url>
+    <url>http://198.104.107.142:8000/sdmon.exe</url>
     <url>http://198.144.189.90/tplink</url>
+    <url>http://198.200.58.21/install.ps1</url>
+    <url>http://198.200.58.21:8081/install.ps1</url>
+    <url>http://198.211.104.54/data.js</url>
     <url>http://199.16.59.214:59376/bin.sh</url>
     <url>http://199.16.59.214:59376/i</url>
     <url>http://200.6.91.43:42290/bin.sh</url>
@@ -4055,6 +4352,7 @@
     <url>http://200.59.83.64:34708/bin.sh</url>
     <url>http://200.59.83.88:39482/i</url>
     <url>http://200.59.86.12:52881/i</url>
+    <url>http://200.125.32.102:8080/m63.exe</url>
     <url>http://200.149.213.242:56004/i</url>
     <url>http://201.110.6.45:47850/bin.sh</url>
     <url>http://201.110.6.45:47850/i</url>
@@ -4080,15 +4378,32 @@
     <url>http://202.110.19.121:60946/i</url>
     <url>http://202.141.166.71:34663/i</url>
     <url>http://202.169.234.32:52068/bin.sh</url>
+    <url>http://203.91.76.102:1058/h</url>
     <url>http://203.177.251.31:39406/bin.sh</url>
+    <url>http://206.238.180.72:443/msvcp.dll</url>
+    <url>http://206.238.180.72:443/msvcp140.dll</url>
+    <url>http://206.238.180.72:443/sqlwriter.exe</url>
+    <url>http://206.238.180.72:443/style.cat</url>
+    <url>http://206.238.180.72:951/msvcp.dll</url>
+    <url>http://206.238.180.72:951/msvcp140.dll</url>
+    <url>http://206.238.180.72:951/sqlwriter.exe</url>
+    <url>http://206.238.180.72:951/style.cat</url>
     <url>http://207.56.138.150:65534/02.08.2022.exe</url>
     <url>http://207.154.242.220/__utm.gif</url>
     <url>http://207.180.232.206:8080/cron.sh</url>
     <url>http://207.180.232.206:8080/postgres.sh</url>
     <url>http://207.180.232.206:8080/xlg.sh</url>
+    <url>http://208.123.119.125:54346/sspicli.dll</url>
+    <url>http://210.1.226.5:8000/main.exe</url>
+    <url>http://210.1.226.5:8000/main.lua</url>
     <url>http://210.114.11.173:806/load</url>
+    <url>http://211.101.239.28:8182/mir200/map/nmdl.exe</url>
     <url>http://211.252.152.47/js/lw.txt</url>
     <url>http://212.11.64.228</url>
+    <url>http://212.64.0.224:8091/cf_fe5c26.t</url>
+    <url>http://212.64.0.224:8091/lb_fe5c26.bat</url>
+    <url>http://212.64.0.224:8091/wl.t</url>
+    <url>http://212.83.162.37/band.png</url>
     <url>http://212.160.175.18:25000/i</url>
     <url>http://213.21.229.201/nova.sh</url>
     <url>http://213.109.202.227/j.ad</url>
@@ -4143,6 +4458,7 @@
     <url>http://216.126.224.83/hiddenbin/boatnet.mpsl</url>
     <url>http://217.71.225.163:5000/av.scr</url>
     <url>http://217.71.225.163:5000/video.scr</url>
+    <url>http://217.138.201.140:8988/swt</url>
     <url>http://217.150.78.122:5005/</url>
     <url>http://218.16.164.187:38087/i</url>
     <url>http://218.29.147.197:50543/bin.sh</url>
@@ -4298,6 +4614,7 @@
     <url>http://221.15.194.119:57517/bin.sh</url>
     <url>http://221.15.194.119:57517/i</url>
     <url>http://221.15.216.102:47605/bin.sh</url>
+    <url>http://221.121.2.177:18080/l.exe</url>
     <url>http://221.200.117.247:48902/bin.sh</url>
     <url>http://221.200.117.247:48902/i</url>
     <url>http://221.202.17.37:41502/bin.sh</url>
@@ -4478,12 +4795,16 @@
     <url>http://292192cl.nyashtop.top/providerimagepollsecureupdatewordpressdatalifeprivatetemporary.php</url>
     <url>http://383852cm.n9shka.top/eternalhttpapigeneratordatalife.php</url>
     <url>http://696969cm.n9shka.top/vm_httpupdateauthsqlwp.php</url>
+    <url>http://888317.xyz</url>
     <url>http://940942cm.nyash.es/updatemultisqluniversaltrack.php</url>
+    <url>http://3024601841:1999/c</url>
     <url>http://a1028861.xsph.ru/03e52ccd.php</url>
     <url>http://a1046521.xsph.ru/e73ec431.php</url>
     <url>http://a1184120.xsph.ru/2673398c.php</url>
     <url>http://adhp.neterra.net/bins/fent.sh4</url>
+    <url>http://ai4education.me/lghvdcunib/app_windows_amd64.exe</url>
     <url>http://ajsdiaolke.shop/endpoint</url>
+    <url>http://alphaprod.s3.amazonaws.com/aws/100__destined_for_your_love_936022961</url>
     <url>http://amcomri.upro.site/.tmb/id44/313606953372.jpg</url>
     <url>http://amcomri.upro.site/.tmb/id44/ffobs.png</url>
     <url>http://ansj.duckdns.org</url>
@@ -4530,9 +4851,17 @@
     <url>http://botnet.rehannnap.my.id/johenlastgen/johen.spc</url>
     <url>http://botnet.rehannnap.my.id/johenlastgen/johen.x86</url>
     <url>http://botnet.rehannnap.my.id/johenlastgen/johen.x86_64</url>
+    <url>http://c2.64.89.161.7.sslip.io/</url>
+    <url>http://c2.64.89.161.7.sslip.io/d/binance/s325cc7.ps1</url>
+    <url>http://c2.64.89.161.7.sslip.io/healthz</url>
+    <url>http://c2.64.89.161.7.sslip.io:80/d/binance/s325cc7.hta</url>
+    <url>http://c2.64.89.161.7.sslip.io:80/d/racebook/gp.exe</url>
+    <url>http://c2.64.89.161.7.sslip.io:80/healthz</url>
+    <url>http://c2.64.89.161.7.sslip.io:80/x</url>
     <url>http://cd73139.tw1.ru/l1nc0in.php</url>
     <url>http://central.pk/corporate/enter/joe/gate.php</url>
     <url>http://check.nid-log.com/api/bootservice.php?tag=9890&amp;query=1</url>
+    <url>http://chi.or.kr/1.exe</url>
     <url>http://chmod0777kk.com/bins/ohshit.sh</url>
     <url>http://chokokft.hu/deam158.rar</url>
     <url>http://chokokft.hu/eqzrsagawteotzfprm203.bin</url>
@@ -4595,9 +4924,16 @@
     <url>http://crazyitaliano.com/titanjr.x86_32</url>
     <url>http://crazyitaliano.com/titanjr.x86_64</url>
     <url>http://cs.catdogcs.top:443/jquery-3.3.1.min.js</url>
+    <url>http://d.zhzy999.net/ip.php</url>
+    <url>http://d8264fad-071f-4138-86d3-432398fa91ef.webhook.site/notificaram_p_default.aspx</url>
     <url>http://dais7nsa.shop/endpoint</url>
+    <url>http://devcloud.omikai.com/assets/font/config.json</url>
+    <url>http://devcloud.omikai.com/assets/font/o.json</url>
+    <url>http://devcloud.omikai.com/assets/font/systems.exe</url>
+    <url>http://devcloud.omikai.com/assets/font/winring0x64.sys</url>
     <url>http://dicshopping.com</url>
     <url>http://dobriykaba.temp.swtest.ru/432b62ce.php</url>
+    <url>http://downlsrv.com/create.exe</url>
     <url>http://eihtvd18vs.top</url>
     <url>http://eliminatedowpq.shop</url>
     <url>http://elstersecure-plus.online</url>
@@ -4611,12 +4947,21 @@
     <url>http://f1083141.xsph.ru/bd5b5c00.php</url>
     <url>http://federalstudentaid-usdepartmentofeducation.tandemcyberops.co/updates.rss</url>
     <url>http://fiftvd15vs.top</url>
+    <url>http://filebin.net/nemesiis2026</url>
+    <url>http://files.catbox.moe/0zkly4.ps1</url>
+    <url>http://files.catbox.moe/nj8ao4.ps1</url>
+    <url>http://fjmoa-149-22-83-52.run.pinggy-free.link:43321/fucktrap.ps1</url>
+    <url>http://fjmoa-149-22-83-52.run.pinggy-free.link:43321/fucktrap.vbs</url>
     <url>http://formjack.page.gd/arquivo_20251211124408.txt</url>
     <url>http://forum.pythr.net</url>
+    <url>http://ftp2.zhzy999.net/ip.php</url>
+    <url>http://ftp2.zhzy999.net/pass.txt</url>
+    <url>http://ftp2.zhzy999.net/ver.txt</url>
     <url>http://game19.flash-myanmar.com/hiddenbin/boatnet.sh4</url>
     <url>http://gbtak.ir/wp-content/078571269562.jpg</url>
     <url>http://gbtak.ir/wp-content/759279720662.jpg</url>
     <url>http://gbtak.ir/wp-content/846569297734.jpg</url>
+    <url>http://geo.plainupdate.com/2c16f479afbbdaf3f0ea1e4cecaf8f0d</url>
     <url>http://gfkuwflbhsjdabnu4nfukerfqwlfwr4rw.ringbalor.com/4360e2c3604f2e85</url>
     <url>http://globalvoice.mobi</url>
     <url>http://hecwcg.cam</url>
@@ -4636,6 +4981,18 @@
     <url>http://hk03.akebi.cc/mips</url>
     <url>http://hk03.akebi.cc/mpsl</url>
     <url>http://hostphpwindowsdriversappssi.duckdns.org/nueva%20carpeta/copi.txt</url>
+    <url>http://hsstandup.com:80/</url>
+    <url>http://hsstandup.com:80/vncutil64.exe</url>
+    <url>http://hsstandup.com:8000/vncutil64.exe</url>
+    <url>http://i.jiancai008.com/sys/abc.txt</url>
+    <url>http://i.jiancai008.com/sys/cba.txt</url>
+    <url>http://i.jiancai008.com/sys/dashosts.exe</url>
+    <url>http://i.jiancai008.com/sys/dll.exe</url>
+    <url>http://i.jiancai008.com/sys/iis.exe</url>
+    <url>http://i.jiancai008.com/sys/microsoftedgeupdate.exe</url>
+    <url>http://i.jiancai008.com/sys/sihosts.exe</url>
+    <url>http://i.jiancai008.com/sys/winring0x64.sys</url>
+    <url>http://i.zhzy999.net/sys/iis.exe</url>
     <url>http://investment.kumbaraan.biz.id/jquery-3.3.1.min.js</url>
     <url>http://ip66-179-93-123.pbiaas.com/wtf/bongripz/crack</url>
     <url>http://js.byxly.vip/arc</url>
@@ -4663,6 +5020,7 @@
     <url>http://mi.limpingbronco.com/kawt2qxfppuenm/index.php</url>
     <url>http://microsoft-telemetry.at/pg/plugin3.plg</url>
     <url>http://microsoft-telemetry.cc/iddr/plugin3.plg</url>
+    <url>http://mindgo.com.tw/patches.zip</url>
     <url>http://mtrx.lol/s.sh</url>
     <url>http://murderryewowp.shop</url>
     <url>http://ndas8m92.shop/endpoint</url>
@@ -4687,6 +5045,7 @@
     <url>http://orgin.ajieapi.top</url>
     <url>http://orgin.ajiecdn03.top</url>
     <url>http://park-and-ride.net/api/v1/update</url>
+    <url>http://pastebin.com/raw/eeebs72f</url>
     <url>http://pdfs.ba5eq.ru/effc16a562b273f0bb5c3e1e41a06a77</url>
     <url>http://peskpdfgif.shop/endpoint</url>
     <url>http://play.mclighthouse.ir/newreaxe.sh</url>
@@ -4698,6 +5057,7 @@
     <url>http://play.mclighthouse.ir/x7k2m9v8b/m9x7k2v8b3.mpsl</url>
     <url>http://play.mclighthouse.ir/x7k2m9v8b/m9x7k2v8b3.sh4</url>
     <url>http://play.mclighthouse.ir/x7k2m9v8b/m9x7k2v8b3.x86</url>
+    <url>http://pre-unico.digital.gob.es/monitoring/healthcheck.aspx?k=healthcheck2026</url>
     <url>http://proffoduwnuq.shop</url>
     <url>http://proxy.zhalenmsl.biz.id/1.sh</url>
     <url>http://proxy.zhalenmsl.biz.id/windyloveyou/debug</url>
@@ -4730,20 +5090,27 @@
     <url>http://smolcatkgi.shop/endpoint</url>
     <url>http://solarstorez.com/lambo/panel/gate.php</url>
     <url>http://speednewapp.monster</url>
+    <url>http://spoo.me/nvdnnq</url>
+    <url>http://sss.9gvjj3.dnslog.cn/x</url>
     <url>http://st.cloins.com/</url>
+    <url>http://stablecoin-api.bilira.co/crypto/fees</url>
     <url>http://sub.areal-parfumi.si/kk/lnnuda.log</url>
     <url>http://sub.areal-parfumi.si/new/ofwcwpm.jpg</url>
     <url>http://sxcvxzxcvcxzoz.wuaze.com/arquivo_20251214095055.txt</url>
     <url>http://system.web/machinekey</url>
     <url>http://taskmgrdev.com/e/jymuty.png</url>
+    <url>http://temp.sh/lovuy/sysx.txt</url>
     <url>http://test-1627838.shop/endpoint</url>
     <url>http://testprofitapi.kkscoin.com</url>
     <url>http://testprofitweb.kkscoin.com</url>
     <url>http://thirstyywowmq.shop</url>
+    <url>http://tmpfiles.org/dl/1796873175.f5a36d93456cb897/woavim9jldrx/f2.ps1</url>
     <url>http://touxzw.ir/sweetwhore/five/fre.php</url>
     <url>http://tsrv4.ws/23.exe</url>
     <url>http://tventyvd20sb.top</url>
     <url>http://twoheartsmatchmaker.com</url>
+    <url>http://twsssssssssss-1380831935.cos.ap-singapore.myqcloud.com/1.exe&amp;echo</url>
+    <url>http://un.info.np/users/app_protected_files</url>
     <url>http://vmi3015523.contaboserver.net/8usa.sh</url>
     <url>http://vmi3015523.contaboserver.net/bins/unhanaaw.arm6</url>
     <url>http://vmi3015523.contaboserver.net/bins/unhanaaw.arm7</url>
@@ -4778,6 +5145,7 @@
     <url>http://www.aligoogle.xyz:8880/jquery-3.3.1.min.js</url>
     <url>http://www.dutchhoward.com/r08c/</url>
     <url>http://www.globalimportsexport.co.nz</url>
+    <url>http://www.intranetntplc.com/meshagents?id=4&amp;meshid=m3fh5egx7elm%40kuuhomvrkmsxp8df3o6erszij77b%40ibk0fksaiv2oae1vth4zje&amp;installflags=0</url>
     <url>http://www.polybreadphx.com/b0y4/</url>
     <url>http://www.remote.pythr.net</url>
     <url>http://www.sarele.com/docview/fre.php</url>
@@ -4792,6 +5160,8 @@
     <url>http://www.wwwvirtualapps.pythr.net</url>
     <url>http://www1.ethergases.app</url>
     <url>http://wwwwwwstaging.ethergases.app</url>
+    <url>http://x.trustx.cc/iispost.php</url>
+    <url>http://x.trustx.cc/sys/iis.exe</url>
     <url>http://xn--premit-0eb.xyz</url>
     <url>http://yg5sjx5kzy.com</url>
     <url>http://zeleitex.com</url>
@@ -4879,6 +5249,7 @@
     <url>https://8q.skysh1ne.ru/dmkivv3d</url>
     <url>https://8r1qnkm3.rabk0r5pech.ru/?=check&amp;&amp;actmn=iunnboqnsxymrgtq</url>
     <url>https://8udp8.j-1-ngleknob.ru/oo9n1e0z</url>
+    <url>https://9a84bfeab8f425.app.lhr.life/rexan2.hta</url>
     <url>https://9lp0.sn-1-rlpatch.ru/1gjhth0j</url>
     <url>https://9luf.hexapulse.ru/ip55xdho</url>
     <url>https://9luf.hexapulse.ru/mw2h1wqn</url>
@@ -4903,6 +5274,7 @@
     <url>https://37msl.t1nkercove.ru/csdlkfjb</url>
     <url>https://38.47.123.60/dot.gif</url>
     <url>https://42b.skyfl0w.ru/vkvgugg2</url>
+    <url>https://45-207-225-224.sslip.io:7443/dl/fd865e6bc841d84437b1/fujimihelper.exe</url>
     <url>https://45.130.83.0/24</url>
     <url>https://45.138.12.0/24</url>
     <url>https://46.4.77.212/</url>
@@ -4918,6 +5290,7 @@
     <url>https://49.13.39.215/</url>
     <url>https://49.232.158.251/feedapi/v1/newsserver/api/getpassword</url>
     <url>https://49.235.187.155/cx</url>
+    <url>https://52.247.250.166/</url>
     <url>https://52r1hjg1.ch2ntro1ley.ru/?apikey=djhcqfdllhnhpswi&amp;activityid=c6720680-557f-4ae1-a38f-f5db317fe971&amp;ocid</url>
     <url>https://59.110.6.123/visit.js</url>
     <url>https://60.28.220.196/en-us/silentauth</url>
@@ -4934,7 +5307,10 @@
     <url>https://75.wave5tone.ru/du6xu3kr</url>
     <url>https://75.wave5tone.ru/g5ka34wn</url>
     <url>https://78.47.61.36/</url>
+    <url>https://81.22.193.248:8443/stage.ps1</url>
     <url>https://81.70.189.76/ga.js</url>
+    <url>https://84.32.70.155:9443/t/p.aspx</url>
+    <url>https://84.32.70.155:9443/t/p.aspx?t=831bcdcabba934563d11fb95303c28a8570404ca5c05dec222faf663fcd6dd2f</url>
     <url>https://84hjxo5f.skyf1ow.ru/?apikey=rknyxndyvpsiqvct&amp;activityid=792175c7-1602-4a81-b5e0-65cf9961e503&amp;ocid</url>
     <url>https://88.99.235.235/</url>
     <url>https://88r.cloudn0de.ru/o244k75i</url>
@@ -4945,11 +5321,13 @@
     <url>https://94.154.35.238/sweetwhore/five/pvqdq929bsx_a_d_m1n_a.php</url>
     <url>https://94.166.129.148:8443/sda1/got/av.lnk</url>
     <url>https://94.166.129.148:8443/sda1/got/av.scr</url>
+    <url>https://94.183.156.20.sslip.io/miner/guard.ps1</url>
     <url>https://106.52.154.100:8888/supershell/login/</url>
     <url>https://107.173.152.144:8888/</url>
     <url>https://109.107.168.159/assets/%d0%a0%d0%b0%d0%b4%d0%b0%d1%80%20%d0%94%d0%9f%d0%a1.apk</url>
     <url>https://109.107.168.159/download-apk?tks=tks=171225095613</url>
     <url>https://110.40.184.247/ca</url>
+    <url>https://113.20.3.196/api/agent/bundle</url>
     <url>https://113.31.106.106/preserve/extranet/lff00fq6u2h0</url>
     <url>https://116.196.82.90/match</url>
     <url>https://116.203.164.0/</url>
@@ -4971,6 +5349,7 @@
     <url>https://143.244.55.0/24</url>
     <url>https://144.76.97.182/</url>
     <url>https://146.19.233.250/ptj</url>
+    <url>https://146.70.147.23:443/download/hello_main.aspx</url>
     <url>https://151.16.27.87:8443/sda1/av.lnk</url>
     <url>https://151.16.27.87:8443/sda1/av.scr</url>
     <url>https://151.16.27.87:8443/sda1/photo.lnk</url>
@@ -4992,10 +5371,12 @@
     <url>https://159.203.25.237/dingo</url>
     <url>https://159.223.220.165/owa/</url>
     <url>https://164.90.169.184/ca</url>
+    <url>https://167-114-187-145.sslip.io/wd.ps1</url>
     <url>https://167.233.150.198/</url>
     <url>https://167.233.223.34/</url>
     <url>https://167.233.225.221/</url>
     <url>https://168.119.108.231/</url>
+    <url>https://169.254.169.254/metadata</url>
     <url>https://172.31.46.170/updates.rss</url>
     <url>https://172.233.72.15/fwlink</url>
     <url>https://173.239.211.0/24</url>
@@ -5005,11 +5386,13 @@
     <url>https://179.43.175.22</url>
     <url>https://179.43.175.22.nip.io/dl/</url>
     <url>https://179.43.175.22.nip.io/dl/avkiller_2d.zip</url>
+    <url>https://179.43.175.22.nip.io/dl/credscan6.ps1</url>
     <url>https://179.43.175.22.nip.io/dl/v8agent.exe</url>
     <url>https://179.43.175.22/dl/credscan6.ps1</url>
     <url>https://185.208.156.252/u9dvjmfd/index.php</url>
     <url>https://188.40.215.132/</url>
     <url>https://188.119.112.115/dlpagent.msi</url>
+    <url>https://189.172.26.35/</url>
     <url>https://191.96.225.126/appstore/index.php</url>
     <url>https://193.32.177.63:5001/script/download/8</url>
     <url>https://193.111.117.131</url>
@@ -5037,6 +5420,7 @@
     <url>https://a.storyblok.com/f/259791/x/91e2f5fa2f/attachments.zip</url>
     <url>https://a.storyblok.com/f/259791/x/94f59e378f/questionnaire.zip</url>
     <url>https://a.storyblok.com/f/259837/x/21e6a04837/defense-video.zip</url>
+    <url>https://ab5fa5cf6b3037.app.lhr.life/rexan2.hta</url>
     <url>https://abbeymathiass.com:8443/aa</url>
     <url>https://abernaahy.sbs/api/v1/verify</url>
     <url>https://abrababa.xyz/epstein.exe</url>
@@ -5051,12 +5435,16 @@
     <url>https://ah.cpc8u.ru/nz6zq7l9cj.md5</url>
     <url>https://ah.cpc8u.ru/qdhln3x7rd.md5</url>
     <url>https://ai2uuwqw.ecumen1sm0ff.ru/?apikey=ctueyxvwgzgzyehe&amp;activityid=6517c2b0-1528-4e89-b487-eef362f5ed99&amp;ocid</url>
+    <url>https://aic2.fuckapt.com/gorstatic/x9k</url>
+    <url>https://aic2.fuckapt.com/nim142748/check_in?os=windows&amp;arch=amd64</url>
     <url>https://aiposcmplso2.com/ytflmzvinjninwm3/</url>
     <url>https://aiposcmplso42343.com/ytflmzvinjninwm3/</url>
     <url>https://aiposcmplsoi343.com/ytflmzvinjninwm3/</url>
     <url>https://aiposcmplsoi3467.com/ytflmzvinjninwm3/</url>
     <url>https://ajiromshow.online</url>
     <url>https://alaskabrudka.xyz/cnrr.exe</url>
+    <url>https://alphaprod.s3.amazonaws.com/aws/100__destined_for_your_love_936022961/chrome-2.exe</url>
+    <url>https://alphaprod.s3.amazonaws.com/aws/100__destined_for_your_love_936022961/lake</url>
     <url>https://altamayozuae.cfd</url>
     <url>https://am.xkx0o.ru/uvrlmm4nq6.md5</url>
     <url>https://am.xkx0o.ru/yextnxlsnf.md5</url>
@@ -5160,6 +5548,8 @@
     <url>https://bymett.com/data/useraccount.aspx</url>
     <url>https://c.statcounter.com/12959680/0/f1596509/1/</url>
     <url>https://c.statcounter.com/13025547/0/0a557459/1/</url>
+    <url>https://c2.64.89.161.7.sslip.io:80/d/binance/s325cc7.hta</url>
+    <url>https://c2.64.89.161.7.sslip.io:80/d/binance/s325cc7.ps1</url>
     <url>https://c12.softc0re.ru/objchwvb</url>
     <url>https://c12.softc0re.ru/zccqnx7e</url>
     <url>https://cam1.j1tmech2nic.ru/8nyustcq</url>
@@ -5229,8 +5619,10 @@
     <url>https://cdn.jsdelivr.net/gh/service28-discovery-registr/xc312-ahkj481-faj712-hsd52-hoo8/qgd759</url>
     <url>https://cdn.jsdelivr.net/gh/token-issuer-svc/88ss-12bnm-140-ok/nim5</url>
     <url>https://cdn.jsdelivr.net/gh/token-issuer-svc/api80-1int-m35461/bmmm</url>
+    <url>https://cdn.kuemeranti.store/p/wvyiy9e</url>
     <url>https://cdn.tagbox.io/assets/6939ddbee4f7fe0011781587/102ab680-da6b-4f03-9903-96157f889f3f---msi_pro_with_b64.png</url>
     <url>https://cdn.tagbox.io/assets/6939ddbee4f7fe0011781587/79205c26-b2ef-4c40-bb4b-030adbbe98e0---msi_pro_with_b64.png</url>
+    <url>https://cdn.updatedebian.work:443/api/v0/vendor/settings</url>
     <url>https://cerkery.com/7y7y.js</url>
     <url>https://cerkery.com/js.php</url>
     <url>https://cfb8.ba5eq.ru/effc16a562b273f0bb5c3e1e41a06a77</url>
@@ -5247,6 +5639,7 @@
     <url>https://clickzstreamer.com/go/cdff9f96-8cbd-4c44-b679-2f612a64cd00</url>
     <url>https://climatehero.me/xmlrpc.php</url>
     <url>https://cloud-salchechon.com/burgi.zip</url>
+    <url>https://cloud.hello-guitar.com/apps/richdocumentscode/dlllhost.exe</url>
     <url>https://clovixo.com/go/35b66391-3541-4d40-a116-52515cc39b9e</url>
     <url>https://cocorost-556.jp/</url>
     <url>https://code.nodesources.top:2096/jquery-3.3.1.min.js</url>
@@ -5273,6 +5666,7 @@
     <url>https://crical.mail-craft.store/</url>
     <url>https://crolinpanrol.luxmailing.store/</url>
     <url>https://cropenval8.mail-lab.store/</url>
+    <url>https://crossing-builder-alleged-cornwall.trycloudflare.com/</url>
     <url>https://culdar.bo0ndc0pe.ru/7dp4gqdj</url>
     <url>https://culdar.bo0ndc0pe.ru/vnijx9ur</url>
     <url>https://cw.acr0b2tdiffer.ru/grb78qxp</url>
@@ -5324,8 +5718,11 @@
     <url>https://dl.dropboxusercontent.com/scl/fi/slx06ol4jmjqn16icggin/.pptx</url>
     <url>https://dl.dropboxusercontent.com/scl/fi/sumch8o12a4ko7wqqtrgo/kxsxhx-f.txt</url>
     <url>https://dl.dropboxusercontent.com/scl/fi/vx23391zdxqu3qirc5z7g/241002-2024-ga-10-v2.pdf</url>
+    <url>https://dl.hfgjjkrewjk.com/look/jvcfg_domain.json</url>
+    <url>https://dl.hfgjjkrewjk.com/look/jvcfg_domain_auto.json</url>
     <url>https://docs.doc2rprevn.buzz/?username=</url>
     <url>https://docs.doc2rprevn.buzz?username=</url>
+    <url>https://docushare.b-cdn.net/getdocumentbyname.php?path=abc.zip</url>
     <url>https://docusharepoint.fundament-advisory.buzz/?3agw=nl9</url>
     <url>https://docx1.b4a.app/download.html?id=88&amp;search=tuh3m0xez3npqzr4terfd2zhsnzasgt1zedgawjhvxflazkwyudwewzieglimli1tg5safltegw=</url>
     <url>https://domainapi.lospollos.com/actualdomain?key=ea6ff61a45e946c287ea5f121c4f2e4b</url>
@@ -5382,8 +5779,11 @@
     <url>https://etlhyd.com</url>
     <url>https://ets.aww88.net/</url>
     <url>https://ets.luckyturbo88.top/</url>
+    <url>https://etyoz-23-234-91-217.run.pinggy-free.link/rexan.vbs?r=x692936.vbs</url>
     <url>https://evy2023website.nohasslebusiness.com</url>
     <url>https://ew.t2kec2reujo.ru/thyrwsrn</url>
+    <url>https://exoticamart.oss-ap-southeast-1.aliyuncs.com/9aqxnxd9cn1wmu9.bin</url>
+    <url>https://exoticamart.oss-ap-southeast-1.aliyuncs.com/fiz8wmvagt4roqie.exe</url>
     <url>https://expressinvoicesinvoice27.ngrok.pro/invoiceservice1.zip</url>
     <url>https://f9u.stormm1st.ru/lrhlf53h</url>
     <url>https://f94vb8l0.ecumen1sm0ff.ru/?apikey=gtbujubcvlofmswr&amp;activityid=186e880f-00e2-4a00-80d7-8f2cbb1fbe42&amp;ocid</url>
@@ -5402,10 +5802,21 @@
     <url>https://feqvan.windc0met.ru/k3mkxc85</url>
     <url>https://fg.r.ap-execcompliance.vu/</url>
     <url>https://field.f2rewel1lever.ru/llb5caj8</url>
+    <url>https://filebin.net/nemesiis2026</url>
+    <url>https://filebin.net/nemesiis2026/</url>
+    <url>https://filebin.net/nemesiis2026/&lt;x&gt;-nn.ps1</url>
+    <url>https://filebin.net/nemesiis2026/p-03.ps1?download=1</url>
+    <url>https://filebin.net/nemesiis2026/p-08.ps1</url>
+    <url>https://filebin.net/nemesiis2026/p-08.ps1?download=1</url>
+    <url>https://filebin.net/nemesiis2026/p-19.ps1</url>
+    <url>https://filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe</url>
+    <url>https://files.catbox.moe/0zkly4.ps1</url>
     <url>https://files.catbox.moe/6ndte2.ps1</url>
     <url>https://files.catbox.moe/6u3h4d.ps1</url>
+    <url>https://files.catbox.moe/8mazn8.aspx</url>
     <url>https://files.catbox.moe/deut1l.ps1</url>
     <url>https://files.catbox.moe/eou1uo.ps1</url>
+    <url>https://files.catbox.moe/nj8ao4.ps1</url>
     <url>https://files.catbox.moe/of70h8.ps1</url>
     <url>https://files.catbox.moe/p4028u.ps1</url>
     <url>https://fina-career.com/laka/index.html</url>
@@ -5442,6 +5853,7 @@
     <url>https://forum.a7mpr0tori.ru/1tjwzi1k</url>
     <url>https://forum.a7mpr0tori.ru/209o6tcm</url>
     <url>https://fox.sunf0rest.ru/l1tfornw</url>
+    <url>https://foxxdentalpbx.mtechli.com/restapps/msedge.exe</url>
     <url>https://fp57ddz7.stormh1ll.ru/?apikey=vcajttynrbqxnrzx&amp;activityid=b0dc64b4-3178-413b-a02d-3ad8da189df3&amp;ocid</url>
     <url>https://fq3v.darkf1eld.ru/gtemy6mv</url>
     <url>https://fq3v.darkf1eld.ru/jh3h7jmc</url>
@@ -5494,13 +5906,18 @@
     <url>https://git.parscoders.com/faral/myname/-/raw/main/main.exe</url>
     <url>https://github-scanner.com/l6e.exe</url>
     <url>https://github.com/asmroyal/cd4/releases/download/cd4/cd4.exe</url>
+    <url>https://github.com/beichendream/godpotato/releases/download/v1.20/godpotato-net2.exe</url>
+    <url>https://github.com/beichendream/godpotato/releases/download/v1.20/godpotato-net4.exe</url>
     <url>https://github.com/d7-te</url>
     <url>https://github.com/dayser340-source/clickchrome/raw/refs/heads/main/chrome.apk</url>
+    <url>https://github.com/hackerschoice/binary/raw/refs/heads/main/gsocket/bin/gs-netcat_x86_64-cygwin_full.zip</url>
+    <url>https://github.com/itm4n/printspoofer/releases/download/v1.0/printspoofer64.exe</url>
     <url>https://github.com/lonergigs-code/docusign/releases/download/v1.9.1/docusignsetup.exe</url>
     <url>https://github.com/msdnedgesupport</url>
     <url>https://github.com/theravenfile/daily-hunt/blob/main/dragonforce%20ransomware</url>
     <url>https://github.com/ud-7-te</url>
     <url>https://github.com/vlad213-tex/1/raw/1/tunnel.exe</url>
+    <url>https://gitlabresource.com/iis.js</url>
     <url>https://gizmo.skysh1ne.ru/65jm5aux</url>
     <url>https://glaronhal.lxmail.store/</url>
     <url>https://glasal.luxmail.space/</url>
@@ -5527,6 +5944,7 @@
     <url>https://gog.nigeriaafricatime.com/</url>
     <url>https://gomail.com.tr/</url>
     <url>https://goncllves.click/api/v1/status</url>
+    <url>https://gotta-nature-unwrap-insert.trycloudflare.com</url>
     <url>https://goxhel.v-1-nexettle.ru/d7my7vtg</url>
     <url>https://griffihhs.click/api/v1/status</url>
     <url>https://grit.sn-1-rlpatch.ru/2gtemakm</url>
@@ -5595,6 +6013,7 @@
     <url>https://hur.aww88.net/</url>
     <url>https://hur.luckyturbo88.top/</url>
     <url>https://hwr.skyfl0w.ru/2ib580v1</url>
+    <url>https://hxbdoor.one/raw/0t4xiyi7</url>
     <url>https://hyidb.f0rtunmentho1.ru/b5fr85km</url>
     <url>https://hyltok.b0rzvorsink2.ru/8758v83q</url>
     <url>https://hyltok.b0rzvorsink2.ru/qca3ks99</url>
@@ -5655,6 +6074,7 @@
     <url>https://k9v3.sn-1-pixel.ru/0z063hao</url>
     <url>https://k9v3.sn-1-pixel.ru/u7gv0g8b</url>
     <url>https://kabollarias.shop</url>
+    <url>https://kaquanhao.oss-cn-hongkong.aliyuncs.com/svchost.exe</url>
     <url>https://karf1x.clearl1nk.ru/n8v7fyxd</url>
     <url>https://kavqet.me2n5precede.ru/ge6ypl78</url>
     <url>https://kavqet.me2n5precede.ru/h1x4b0it</url>
@@ -5711,6 +6131,9 @@
     <url>https://linkspans.com/go/7110a328-a727-4c2c-9e88-3a71adf76cb1</url>
     <url>https://lj1a3x3o.maidalensesalvy.ru/?=check&amp;&amp;actmn=wpcnmejrtfpewrye</url>
     <url>https://lmsx6.lightw1nd.ru/5e1aoz4t</url>
+    <url>https://localaiphotoshop.com/files/ms-render.exe</url>
+    <url>https://localaiphotoshop.com/files/mswsock.dll</url>
+    <url>https://localaiphotoshop.com/files/rns.exe</url>
     <url>https://lojqes.clearl1nk.ru/iu45pubp</url>
     <url>https://lojqes.clearl1nk.ru/xloyzliz</url>
     <url>https://loom.quartz-nibble.ru/brzab8dm</url>
@@ -5743,6 +6166,7 @@
     <url>https://mail.mastersharks.com/</url>
     <url>https://mail.sturmsgroup.com/</url>
     <url>https://marshalh.icu/api/v1/session</url>
+    <url>https://maximo.dart.org/maximo/svchost.exe</url>
     <url>https://me0.lo5ermedi0c.ru/knvxrovt</url>
     <url>https://mediamanagerverif.com/go/2bf025b9-52c0-4587-bf7f-9a8cdd459851</url>
     <url>https://mediamanagerverif.com/go/9626641b-871b-45e1-b360-84e2767326cc</url>
@@ -5765,6 +6189,7 @@
     <url>https://mibz3o.c2rb0lduty.ru/gx1wxaan</url>
     <url>https://mind.cloudn0de.ru/c5f39x6p</url>
     <url>https://mind.cloudn0de.ru/srnmfg2c</url>
+    <url>https://mindgo.com.tw/patches.zip</url>
     <url>https://mint.skyf0rge.ru/v4vn6top</url>
     <url>https://miqvut.g2erharve5t.ru/5dz2pm0k</url>
     <url>https://miqvut.g2erharve5t.ru/6xe5ii7b</url>
@@ -5787,6 +6212,7 @@
     <url>https://mufqen.b0rzvorsink2.ru/b1btmj0u</url>
     <url>https://mug.t1nkercove.ru/3p8kazpl</url>
     <url>https://mug.t1nkercove.ru/uvwjwmdl</url>
+    <url>https://mulanpop.com/m/lb_fe5c26.xt</url>
     <url>https://mur7es.di5pl2yleft.ru/wdbn04zd</url>
     <url>https://murd1n.gethun8le2r.ru/qwwh2j82</url>
     <url>https://murd1n.gethun8le2r.ru/ust4o82n</url>
@@ -5799,7 +6225,17 @@
     <url>https://n8a.lightw1nd.ru/00qtsr8k</url>
     <url>https://n8a.lightw1nd.ru/u16f6xqd</url>
     <url>https://naver-file.com/download/list.php?q=e1&amp;18467=41</url>
+    <url>https://near-copper-alligator.myfilebase.com/ipfs/qmpkifwt7mqmdgm7cs8pplymab15xmcvvu5qfhft8b2yuw</url>
+    <url>https://near-copper-alligator.myfilebase.com/ipfs/qmyvyceat4htvyptqf2mam8upqei6qadpwelwzzpcgpiw6</url>
     <url>https://nekta-joy.xyz/__utm.gif</url>
+    <url>https://neme.excellentboy.xyz/msedge.dll</url>
+    <url>https://neme.excellentboy.xyz/msedge_http.dll</url>
+    <url>https://neme.excellentboy.xyz/nemesiis.exe</url>
+    <url>https://nemesis-relay.coral-86-2.workers.dev/exfil</url>
+    <url>https://nemesis-relay.coral-86-2.workers.dev/nc.ps1</url>
+    <url>https://nemesis-relay.infraestrutura-dab.workers.dev/exfil</url>
+    <url>https://nemesis-relay.infraestrutura-dab.workers.dev/nc.ps1</url>
+    <url>https://nemesis-relay.infraestrutura-dab.workers.dev/ps1</url>
     <url>https://nettrilo.com/go/4c5443a1-ba90-487a-839a-b67a2b0317a8</url>
     <url>https://nettrilo.com/go/708fba2f-fbc0-45d0-831f-4e92054b1b73</url>
     <url>https://nexus.cloudm1x.ru/9lcnvicw</url>
@@ -5864,14 +6300,20 @@
     <url>https://pak.psgiran.news/</url>
     <url>https://panplanning.com</url>
     <url>https://passatempobasico.com.br/wine.php</url>
+    <url>https://pastebin.com/raw/1zktadwu</url>
     <url>https://pastebin.com/raw/5tddmvmc</url>
+    <url>https://pastebin.com/raw/eeebs72f</url>
+    <url>https://pastebin.com/raw/fvx4yqcs</url>
     <url>https://pastebin.com/raw/fxzr3jet</url>
+    <url>https://pastebin.com/raw/h1ne2ku9</url>
     <url>https://pastebin.com/raw/zggki6qq</url>
+    <url>https://pastebin.com/raw/{fvx4yqcs</url>
     <url>https://patch.sp1nterpad.ru/f4yx91og</url>
     <url>https://patch.sp1nterpad.ru/yujxsjs1</url>
     <url>https://pax.jokimecat88.top/</url>
     <url>https://pax.psgiran.news/</url>
     <url>https://paxhel.bramble-zip.ru/1zkksiwy</url>
+    <url>https://pay.maria.org.tw/</url>
     <url>https://pb6.pw/static/v0</url>
     <url>https://pb6.pw/static/v1</url>
     <url>https://pexvur.b0rzvorsink2.ru/aa9wq1v5</url>
@@ -5908,12 +6350,19 @@
     <url>https://pol-phoen-pdf-74d19a.netlify.app</url>
     <url>https://polonyauniversiteleri.com.tr/samoto/annrqsjdtjwz230.bin</url>
     <url>https://polonyauniversiteleri.com.tr/samoto/juveltwr.lpk</url>
+    <url>https://pomf2.lain.la/f/2ki6wert.bin</url>
+    <url>https://pomf2.lain.la/f/h21r5vaa.bin</url>
+    <url>https://pomf2.lain.la/f/ifmzuw6o.bin</url>
+    <url>https://pomf2.lain.la/f/mzkeqat0.txt</url>
+    <url>https://pomf2.lain.la/f/od525uzt.bin</url>
+    <url>https://pomf2.lain.la/f/uxbm11ij.txt</url>
     <url>https://povqer.rea8erepr1nt.ru/le0742pq</url>
     <url>https://povqer.rea8erepr1nt.ru/lqwdg08u</url>
     <url>https://pp5.frostn0de.ru/hb045hco</url>
     <url>https://pp5.frostn0de.ru/vrp6kl0v</url>
     <url>https://praetor2.a7mpr0tori.ru/6mhgp32b</url>
     <url>https://praetor2.a7mpr0tori.ru/xmrf2yy8</url>
+    <url>https://pre-unico.digital.gob.es/monitoring/healthcheck.aspx?k=healthcheck2026</url>
     <url>https://prion5.ent0molobo1t.ru/9lkcec6r</url>
     <url>https://prion5.ent0molobo1t.ru/br7hqtkv</url>
     <url>https://pripingor.mail-boss.store/</url>
@@ -5924,6 +6373,7 @@
     <url>https://proof3.infide1d0wn.ru/spxt5aeq</url>
     <url>https://prorol638.luxormail.store/</url>
     <url>https://prosil.mail-mentor.store/</url>
+    <url>https://proudly-navigate-george-beth.trycloudflare.com</url>
     <url>https://provenhandshakecap.com/go/3442df81-6329-4d47-8594-73a9455c5363</url>
     <url>https://provenhandshakecap.com/go/c33549db-0cfb-4805-a3f6-64213cd4c3a9</url>
     <url>https://provenhandshakecap.com/go/d2ce67cc-16c8-4a3a-938e-c3389b412786</url>
@@ -5935,8 +6385,11 @@
     <url>https://pt6vy.knurlpocket.ru/h1zuhv0b</url>
     <url>https://pt6vy.knurlpocket.ru/lqbqfnu2</url>
     <url>https://pub-8bf10830d4fa42d3a538fa7b302d55b3.r2.dev/whtfhtyhg%20(1).zip</url>
+    <url>https://pub-9f713b44098e49fc88246a955a24dd58.r2.dev/bootstrap.txt</url>
     <url>https://pub-37f3a615586d47f4996e932bf6df7670.r2.dev/unoaku.txt</url>
     <url>https://pub-251d6c694a0641dd9e95aeca9e3219e8.r2.dev/dex.html</url>
+    <url>https://pub-9156483da38d45109355f96a7ae12cc1.r2.dev/agent-windows-stable</url>
+    <url>https://pub-9156483da38d45109355f96a7ae12cc1.r2.dev/agent-windows.exe</url>
     <url>https://pudlex.mistysky.ru/1izqsm76</url>
     <url>https://puf.808skor.org/</url>
     <url>https://pufnar.r1dsheet5et.ru/t023vmc0</url>
@@ -5989,6 +6442,11 @@
     <url>https://rachelsvineyardkc.org</url>
     <url>https://range.corest0rm.ru/a1eo89u4</url>
     <url>https://range.corest0rm.ru/ex3gk0jd</url>
+    <url>https://raw.githubusercontent.com/atht-sudo/index/refs/heads/main/anka.html</url>
+    <url>https://raw.githubusercontent.com/ctdnewpass/papyrus/</url>
+    <url>https://raw.githubusercontent.com/heker-pro/list-webshell/refs/heads/main/iis_webshell.aspx</url>
+    <url>https://raw.githubusercontent.com/hika-sec/potato-exploits/main/bin/sweetpotato/ntapidotnet.dll</url>
+    <url>https://raw.githubusercontent.com/hika-sec/potato-exploits/main/bin/sweetpotato/sweetpotato.exe</url>
     <url>https://raw.githubusercontent.com/msdnedgesupport</url>
     <url>https://raw.githubusercontent.com/powershellmafia/powersploit</url>
     <url>https://raw.githubusercontent.com/pushop/0/0/0/trf</url>
@@ -6000,8 +6458,10 @@
     <url>https://regent.he8em0nfated.ru/5mj3mbfy</url>
     <url>https://regent.he8em0nfated.ru/c36if5b2</url>
     <url>https://regsigara.com/go/a78798ba-50d8-4cef-9a64-1bd0e917da8e</url>
+    <url>https://regulated-plant-curriculum-athens.trycloudflare.com</url>
     <url>https://regulatory-review.com</url>
     <url>https://reindardt.lol/api/v1/status</url>
+    <url>https://relay.coral-86.eu.org/nc.ps1</url>
     <url>https://renwebdesign.xsrv.jp</url>
     <url>https://reson.jazzm1s8uid.ru/4f2b56pe</url>
     <url>https://reson.jazzm1s8uid.ru/j0j223r9</url>
@@ -6068,6 +6528,7 @@
     <url>https://server10.rentalhousezz.net/</url>
     <url>https://server11.cdneurop.cloud/</url>
     <url>https://service-b0kt7bkd-1307485220.cd.tencentapigw.com/api/x</url>
+    <url>https://service-desk1.s3.us-east-1.amazonaws.com/download1/kb2923571.r</url>
     <url>https://service-o8zbst4b-1312933389.bj.tencentapigw.com.cn/search</url>
     <url>https://serviciilaser.ro/xmlrpc.php</url>
     <url>https://servinglane.com/go/83864c8d-2168-4d4e-bf47-b67a99e6178a</url>
@@ -6116,6 +6577,9 @@
     <url>https://sind.ec/cloud-services/services/saas/</url>
     <url>https://sirvex.e9uilyb5opr.ru/3nd85dty</url>
     <url>https://sirvex.e9uilyb5opr.ru/r5iq73dc</url>
+    <url>https://site.hfgjjkrewjk.com/look/jv7.dat</url>
+    <url>https://site.hfgjjkrewjk.com/look/jvcfg_light_mp.json</url>
+    <url>https://site.hfgjjkrewjk.com/look/k8d2x_622.dat</url>
     <url>https://sj.m1stycliff.ru/dq2tdu9h</url>
     <url>https://skoberne.si</url>
     <url>https://slag.effu5m0unt.ru/c3pv8km0</url>
@@ -6162,6 +6626,7 @@
     <url>https://sri-lanka-traumurlaub.com</url>
     <url>https://ssf.77zeus.com/</url>
     <url>https://ssl-host.com/lp/home</url>
+    <url>https://stablecoin-api.bilira.co/crypto/fees</url>
     <url>https://stake.dou5etossin8.ru/80e6ocg6</url>
     <url>https://starprimeinternational.uk/acornhome/download.php</url>
     <url>https://startingdestine.com/go/ad3b65a2-9255-4017-a1e1-087bcca4e2ef</url>
@@ -6194,6 +6659,7 @@
     <url>https://sugbim.imp0rttwi5t.ru/qviu8f70</url>
     <url>https://sup.808skor.org/</url>
     <url>https://sup.merahsm188.top/</url>
+    <url>https://support.globalmining-services.top/assets/dl/f3fda80c9e4d8a0d.txt</url>
     <url>https://suvnit.luz7it5tretch.ru/tilasrf6</url>
     <url>https://synap.nerv0u5radic.ru/ix0p1buh</url>
     <url>https://synap.nerv0u5radic.ru/mztdiyvi</url>
@@ -6211,6 +6677,7 @@
     <url>https://tadqis.gir1y5om.ru/pvb4wkpq</url>
     <url>https://tagsflare.com/go/0c3c343a-abfa-4467-b52d-0c20711b2d7e</url>
     <url>https://taketheright.com/go/ee8430f6-c0db-4d47-95db-3fdcf5941225</url>
+    <url>https://tapfuse.io/raw/hax1.txt</url>
     <url>https://tarfyn.imp2ctto1st.ru/c0xwvmdu</url>
     <url>https://tarfyn.imp2ctto1st.ru/t3gtdl6m</url>
     <url>https://tatemosher.com/cdn-vs/data.php</url>
@@ -6219,6 +6686,7 @@
     <url>https://tazqiv.quartzjolt.ru/4tjwrukz</url>
     <url>https://tazqiv.quartzjolt.ru/wvgrwh1v</url>
     <url>https://tb.stormm1st.ru/7zog43qp</url>
+    <url>https://td-pool-01.f1push-eino.workers.dev/pool</url>
     <url>https://tdh.t2kec2reujo.ru/ds0eawkr</url>
     <url>https://teachingacademy.net:53/assets/zm_bundle.js</url>
     <url>https://teacoffeepremix.in/arquivo_20251215002847.txt</url>
@@ -6230,6 +6698,7 @@
     <url>https://techstalone.com/go/d3aa1081-e2fd-4bc5-b168-5502eae928f1</url>
     <url>https://telegram.me/ahnadar</url>
     <url>https://telem3try.oooppppqqq9999.com:8443/files/surf3ce.exe</url>
+    <url>https://temp.sh/lovuy/sysx.txt</url>
     <url>https://teqvax.gethun8le2r.ru/cp4n1oc8</url>
     <url>https://teqvax.gethun8le2r.ru/mwewj57n</url>
     <url>https://tervul.bi1ingnause2.ru/5xxrd2z7</url>
@@ -6250,6 +6719,8 @@
     <url>https://tivsek.r1dsheet5et.ru/0l3ls26d</url>
     <url>https://tk0001.jiayoutiktok.top/</url>
     <url>https://tki8tul2.rufousquet.ru/?=check&amp;&amp;actmn=ukbxfurzynpqmcyq</url>
+    <url>https://tmpfiles.org/dl/1796873175.f5a36d93456cb897/woavim9jldrx/f2.ps1</url>
+    <url>https://tmpfiles.org/dl/1796874002.228e8d8348086436/wzadi59jzqq7/v13.ps1</url>
     <url>https://to.vzj1o.ru/x8absz9v31.md5</url>
     <url>https://tom-yy.top/f</url>
     <url>https://tommy-bb.lol/f</url>
@@ -6290,6 +6761,16 @@
     <url>https://tuvqen.plume-vortex.ru/08lm7m3y</url>
     <url>https://tuvqen.plume-vortex.ru/zsm35ix4</url>
     <url>https://tuzlam.b2rtdenia1.ru/qkcfjuae</url>
+    <url>https://twsssssssssss-1380831935.cos.ap-singapore.myqcloud.com/</url>
+    <url>https://twsssssssssss-1380831935.cos.ap-singapore.myqcloud.com/1%2eexe</url>
+    <url>https://twsssssssssss-1380831935.cos.ap-singapore.myqcloud.com/1%2eexe&amp;dir</url>
+    <url>https://twsssssssssss-1380831935.cos.ap-singapore.myqcloud.com/1.bin</url>
+    <url>https://twsssssssssss-1380831935.cos.ap-singapore.myqcloud.com/1.exe</url>
+    <url>https://twsssssssssss-1380831935.cos.ap-singapore.myqcloud.com/1.exe%20</url>
+    <url>https://twsssssssssss-1380831935.cos.ap-singapore.myqcloud.com/1.exe&amp;dir</url>
+    <url>https://twsssssssssss-1380831935.cos.ap-singapore.myqcloud.com/1.exe&amp;if</url>
+    <url>https://twsssssssssss-1380831935.cos.ap-singapore.myqcloud.com/1.exe?x=1</url>
+    <url>https://twsssssssssss-1380831935.cos.ap-singapore.myqcloud.com/1.txt</url>
     <url>https://tyr2to6g.cl0udpath.ru/?apikey=hhhofyfxepfgrfem&amp;activityid=f4f6b02b-9818-4745-9745-9dd491c6bb31&amp;ocid</url>
     <url>https://u1.c-3dax.ru/uhmg18e6le.sh</url>
     <url>https://u6mf1131.fr0stw1ng.ru/?apikey=pujhbvcbjxmxiysp&amp;activityid=f0b75a9e-d4a0-43d7-bfc9-40384e4381f6&amp;ocid</url>
@@ -6301,7 +6782,10 @@
     <url>https://u31.darksh1ft.ru/22fbvyl4</url>
     <url>https://u31.darksh1ft.ru/c3vna2qw</url>
     <url>https://ugg.nigeriaafricatime.com/</url>
+    <url>https://ultimatesoft.net/dpapimig.exe</url>
+    <url>https://ultimatesoft.net/extract64.exe</url>
     <url>https://umnj5g1g.skyf1ow.ru/?apikey=lomosvjrsbujgoim&amp;activityid=16d3964e-e88e-4333-b91f-829cb931779d&amp;ocid</url>
+    <url>https://un.info.np/users/app_protected_files/af8edbbd-f352-4266-b02d-8c58c5c2206b/profile/20261294730111.aspx</url>
     <url>https://updates-nessus.org/jquery-3.3.1.min.js</url>
     <url>https://upsinfo2025.com/download/dvmw.pdf</url>
     <url>https://urlhaus.abuse.ch/url/3492755/</url>
@@ -6353,6 +6837,8 @@
     <url>https://warp.thrumblex.ru/4qcfrx6d</url>
     <url>https://warp.thrumblex.ru/hmq700be</url>
     <url>https://wave.softf0x.ru/pa3wtr5g</url>
+    <url>https://webcast-lou-operating-fellowship.trycloudflare.com/py2bd/c2py38-v2.8.zip</url>
+    <url>https://webcast-lou-operating-fellowship.trycloudflare.com/py2bd/install_user.ps1</url>
     <url>https://webmail.apexrnun.com/</url>
     <url>https://webmail.gencoldfire.com/</url>
     <url>https://webmail.mastersharks.com/</url>
@@ -6371,6 +6857,8 @@
     <url>https://wifqen.bunkerle0p2rd.ru/wa26c7u4</url>
     <url>https://wind.mistf1eld.ru/c54xajuj</url>
     <url>https://wind.sn1pbarrel.ru/dushpjsh</url>
+    <url>https://wispy-glade-2b61.leovo9304.workers.dev/dl/w3pt3.exe</url>
+    <url>https://wispy-glade-2b61.leovo9304.workers.dev/dl/winmmc.exe</url>
     <url>https://wizfem.bo0ndc0pe.ru/ltqrn0gl</url>
     <url>https://wkhayejmtdnobpaoaeim.supabase.co/storage/v1/object/public/hfgfjjj/image.jpg</url>
     <url>https://wobnix.c1imby2p.ru/as2njjz6</url>
@@ -6391,6 +6879,8 @@
     <url>https://www.chanderbhushan.com/doc.php</url>
     <url>https://www.document.levelupsky.org/downloads/documentreview.exe</url>
     <url>https://www.dropbox.com/scl/fi/z4vwx6uot2bwugh34fbvz/captcha_v4id882994ft.zip?rlkey=nuh8s42xr9mz2kzkonzwyseaa&amp;st=vk2qu0te&amp;dl=1</url>
+    <url>https://www.intranetntplc.com/meshagents?id=4&amp;meshid=m3fh5egx7elm@kuuhomvrkmsxp8df3o6erszij77b@ibk0fksaiv2oae1vth4zje&amp;installflags=0</url>
+    <url>https://www.ipabus.com/va.txt</url>
     <url>https://www.jyoushin-solar.com/</url>
     <url>https://www.micros0fti.com:8443/myabs.js</url>
     <url>https://www.official-website.usdep-osha-portal.help-and-resources.osha-gov.status-drive.top/osha-portal/?id=gxypupq3su4jevws</url>
@@ -6400,11 +6890,14 @@
     <url>https://www.sg-gsc.com</url>
     <url>https://www.synphaet.co.th/your-products/previous-purchases/all-invoices/</url>
     <url>https://www.windows11codecpack.com/files/windows.11.codec.pack.v2.2.1.setup.exe</url>
+    <url>https://www.xuanying.dpdns.org</url>
     <url>https://wyantgroup.com/xmlrpc.php</url>
     <url>https://x2.bramblefix.ru/5rj6iy7w</url>
     <url>https://x2.bramblefix.ru/u9xnhbv5</url>
     <url>https://xalvor.juren0ksco1d.ru/05ttkogf</url>
     <url>https://xalvor.juren0ksco1d.ru/1pioghxk</url>
+    <url>https://xchat-cdn.oss-accelerate.aliyuncs.com/v9nwin/7z.dll</url>
+    <url>https://xchat-cdn.oss-accelerate.aliyuncs.com/v9nwin/7z.exe</url>
     <url>https://xclur56f.neumechawl.ru/?=check&amp;&amp;actmn=xcxakqftzwzyupqz</url>
     <url>https://xifqen.imp0rttwi5t.ru/yw83lezs</url>
     <url>https://xmg102.wxlmail.com/</url>
@@ -6476,4 +6969,5 @@
     <url>hxxps://steamcommunity.com/profiles/76561199780129524</url>
     <url>hxxps://trustdomainnet.live/files/loginnew.php</url>
     <url>hxxps://trustdomainnet.live/getjson.php</url>
+    <url>wss://179.43.175.22.nip.io/agent</url>
 </urls>
