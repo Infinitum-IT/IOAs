@@ -1711,6 +1711,7 @@ dms1708.art
 dns.wt-oob-server.com
 dnsduck7.duckdns.org
 dnsgogle.com
+dnslog.cn
 dnsnewtds.shop
 dnsproto.no-ip.biz
 dnsresolver.online
@@ -4770,6 +4771,7 @@ parkdau.pics
 parseccomputer.cloud
 parsleymedia.com
 pasa3333.duckdns.org
+paste.rs
 pastebin.com
 patch-provider-247.azurewebsites.net
 patch-provider-597.azurewebsites.net
