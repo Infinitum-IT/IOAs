@@ -2724,6 +2724,7 @@ ht155.duckdns.org
 htax-login.nts-kr.dns.army
 htruriz.grupobonfim.net
 http.n-e.kr
+httpbin.org
 huadong1-aeon.ppxxmr.com
 huawei.duckdns.org
 hub.ivanti.com
