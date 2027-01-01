@@ -1250,8 +1250,10 @@ artex.mingriboy.com
 artex.monirhasan.online
 artex.motna.space
 artex.nerdino.ir
+artex.noog2infra.site
 artex.novapowerhub.com.br
 artex.octopy.dev
+artex.ok7777.eu.cc
 artex.pavelparizek.cz
 artex.paycentral.com.br
 artex.pcnaid.com
@@ -1271,6 +1273,7 @@ artex.srv.nya-nya.top
 artex.startco.dev
 artex.stopatk.com
 artex.suprageir.no
+artex.tokena2b.top
 artex.ttknowledge.top
 artex.vegastarsofficial.com
 artex.veltrix-soft.xyz
@@ -2559,6 +2562,7 @@ dovugoimportar.com
 dovuzi.ragaz.co.za
 dowmload.net
 down-flash.com
+down.zhzy999.net
 downld.net
 download-file.net
 download-version.1-4-9.com
@@ -6796,6 +6800,7 @@ seowebguy.com
 sepfire.duckdns.org
 serdar5588.duckdns.org
 sergejsergejevic.duckdns.org
+server.vietnam852.com
 server1.updateservice.store
 serveral.duckdns.org
 serverattack.sytes.net
@@ -6936,6 +6941,7 @@ sisten32.ddns.net
 site-bb1800ad6bf6.mypreview.site
 site.hfgjjkrewjk.com
 site.jiancai008.com
+site.vietnam852.com
 sitemaps.ethergases.app
 sithchibb.com
 sixmanteams.com
@@ -7107,6 +7113,7 @@ st.bru888.com
 st.dolamax.com
 st.mbnb.cc
 stablecoin-api.bilira.co
+staging.artex.lol
 stand-medal.com
 standardcertifications.com
 standingcomperewhitwo.shop
